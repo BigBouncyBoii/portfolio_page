@@ -1,10 +1,10 @@
 {
-  "active_minutes": 275,
-  "app_seconds": 18065,
+  "active_minutes": 277,
+  "app_seconds": 18248,
   "apps": [
     {
       "name": "Chrome",
-      "seconds": 8922
+      "seconds": 9105
     },
     {
       "name": "VS Code",
@@ -39,7 +39,7 @@
       "seconds": 16
     }
   ],
-  "clicks": 2457,
+  "clicks": 2460,
   "date": "2026-11-29",
   "hours": [
     {
@@ -153,7 +153,7 @@
       "keys": 0
     },
     {
-      "clicks": 0,
+      "clicks": 3,
       "hour": 22,
       "keys": 0
     },
