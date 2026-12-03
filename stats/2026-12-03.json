@@ -1,13 +1,21 @@
 {
-  "active_minutes": 0,
-  "app_seconds": 5,
+  "active_minutes": 3,
+  "app_seconds": 287,
   "apps": [
     {
+      "name": "Chrome",
+      "seconds": 243
+    },
+    {
       "name": "Terminal",
-      "seconds": 5
+      "seconds": 34
+    },
+    {
+      "name": "Other",
+      "seconds": 10
     }
   ],
-  "clicks": 0,
+  "clicks": 23,
   "date": "2026-12-03",
   "hours": [
     {
@@ -56,9 +64,9 @@
       "keys": 0
     },
     {
-      "clicks": 0,
+      "clicks": 23,
       "hour": 9,
-      "keys": 0
+      "keys": 46
     },
     {
       "clicks": 0,
@@ -131,5 +139,5 @@
       "keys": 0
     }
   ],
-  "keys": 0
+  "keys": 46
 }
