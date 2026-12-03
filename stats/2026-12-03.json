@@ -1,10 +1,10 @@
 {
-  "active_minutes": 3,
-  "app_seconds": 287,
+  "active_minutes": 5,
+  "app_seconds": 501,
   "apps": [
     {
       "name": "Chrome",
-      "seconds": 243
+      "seconds": 457
     },
     {
       "name": "Terminal",
@@ -81,7 +81,7 @@
     {
       "clicks": 0,
       "hour": 12,
-      "keys": 0
+      "keys": 4
     },
     {
       "clicks": 0,
@@ -139,5 +139,5 @@
       "keys": 0
     }
   ],
-  "keys": 46
+  "keys": 50
 }
