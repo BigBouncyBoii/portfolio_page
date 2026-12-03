@@ -1,7 +1,7 @@
 {
   "all_time": {
-    "active_minutes": 4454,
-    "app_seconds": 310310,
+    "active_minutes": 4456,
+    "app_seconds": 310524,
     "apps": [
       {
         "name": "VS Code",
@@ -9,7 +9,7 @@
       },
       {
         "name": "Chrome",
-        "seconds": 128326
+        "seconds": 128540
       },
       {
         "name": "Obsidian",
@@ -45,7 +45,7 @@
       }
     ],
     "clicks": 34402,
-    "keys": 322257
+    "keys": 322261
   },
   "daily": [
     {
@@ -252,17 +252,17 @@
       "keys": 6388
     },
     {
-      "active_minutes": 3,
-      "app_seconds": 287,
+      "active_minutes": 5,
+      "app_seconds": 501,
       "clicks": 23,
       "date": "2026-12-03",
-      "keys": 46
+      "keys": 50
     }
   ],
-  "generated_at": "2026-12-03T10:17:24Z",
+  "generated_at": "2026-12-03T13:17:33Z",
   "last_30_days": {
-    "active_minutes": 4454,
-    "app_seconds": 310310,
+    "active_minutes": 4456,
+    "app_seconds": 310524,
     "apps": [
       {
         "name": "VS Code",
@@ -270,7 +270,7 @@
       },
       {
         "name": "Chrome",
-        "seconds": 128326
+        "seconds": 128540
       },
       {
         "name": "Obsidian",
@@ -306,15 +306,15 @@
       }
     ],
     "clicks": 34402,
-    "keys": 322257
+    "keys": 322261
   },
   "last_7_days": {
-    "active_minutes": 1717,
-    "app_seconds": 113686,
+    "active_minutes": 1719,
+    "app_seconds": 113900,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 55525
+        "seconds": 55739
       },
       {
         "name": "VS Code",
@@ -354,15 +354,15 @@
       }
     ],
     "clicks": 15365,
-    "keys": 123083
+    "keys": 123087
   },
   "today": {
-    "active_minutes": 3,
-    "app_seconds": 287,
+    "active_minutes": 5,
+    "app_seconds": 501,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 243
+        "seconds": 457
       },
       {
         "name": "Terminal",
@@ -439,7 +439,7 @@
       {
         "clicks": 0,
         "hour": 12,
-        "keys": 0
+        "keys": 4
       },
       {
         "clicks": 0,
@@ -497,6 +497,6 @@
         "keys": 0
       }
     ],
-    "keys": 46
+    "keys": 50
   }
 }
