@@ -1,11 +1,11 @@
 {
   "all_time": {
-    "active_minutes": 4613,
-    "app_seconds": 320557,
+    "active_minutes": 4638,
+    "app_seconds": 322342,
     "apps": [
       {
         "name": "VS Code",
-        "seconds": 139542
+        "seconds": 141323
       },
       {
         "name": "Chrome",
@@ -21,7 +21,7 @@
       },
       {
         "name": "File Explorer",
-        "seconds": 4924
+        "seconds": 4928
       },
       {
         "name": "Other",
@@ -44,8 +44,8 @@
         "seconds": 46
       }
     ],
-    "clicks": 35536,
-    "keys": 332288
+    "clicks": 35567,
+    "keys": 334683
   },
   "daily": [
     {
@@ -252,21 +252,21 @@
       "keys": 6388
     },
     {
-      "active_minutes": 162,
-      "app_seconds": 10534,
-      "clicks": 1157,
+      "active_minutes": 187,
+      "app_seconds": 12319,
+      "clicks": 1188,
       "date": "2026-12-03",
-      "keys": 10077
+      "keys": 12472
     }
   ],
-  "generated_at": "2026-12-03T16:17:36Z",
+  "generated_at": "2026-12-03T16:47:36Z",
   "last_30_days": {
-    "active_minutes": 4613,
-    "app_seconds": 320557,
+    "active_minutes": 4638,
+    "app_seconds": 322342,
     "apps": [
       {
         "name": "VS Code",
-        "seconds": 139542
+        "seconds": 141323
       },
       {
         "name": "Chrome",
@@ -282,7 +282,7 @@
       },
       {
         "name": "File Explorer",
-        "seconds": 4924
+        "seconds": 4928
       },
       {
         "name": "Other",
@@ -305,12 +305,12 @@
         "seconds": 46
       }
     ],
-    "clicks": 35536,
-    "keys": 332288
+    "clicks": 35567,
+    "keys": 334683
   },
   "last_7_days": {
-    "active_minutes": 1876,
-    "app_seconds": 123933,
+    "active_minutes": 1901,
+    "app_seconds": 125718,
     "apps": [
       {
         "name": "Chrome",
@@ -318,7 +318,7 @@
       },
       {
         "name": "VS Code",
-        "seconds": 33266
+        "seconds": 35047
       },
       {
         "name": "Obsidian",
@@ -330,7 +330,7 @@
       },
       {
         "name": "File Explorer",
-        "seconds": 1472
+        "seconds": 1476
       },
       {
         "name": "Other",
@@ -353,16 +353,16 @@
         "seconds": 23
       }
     ],
-    "clicks": 16499,
-    "keys": 133114
+    "clicks": 16530,
+    "keys": 135509
   },
   "today": {
-    "active_minutes": 162,
-    "app_seconds": 10534,
+    "active_minutes": 187,
+    "app_seconds": 12319,
     "apps": [
       {
         "name": "VS Code",
-        "seconds": 6907
+        "seconds": 8688
       },
       {
         "name": "Chrome",
@@ -374,7 +374,7 @@
       },
       {
         "name": "File Explorer",
-        "seconds": 99
+        "seconds": 103
       },
       {
         "name": "Terminal",
@@ -385,7 +385,7 @@
         "seconds": 3
       }
     ],
-    "clicks": 1157,
+    "clicks": 1188,
     "date": "2026-12-03",
     "hours": [
       {
@@ -469,9 +469,9 @@
         "keys": 4089
       },
       {
-        "clicks": 149,
+        "clicks": 180,
         "hour": 16,
-        "keys": 954
+        "keys": 3349
       },
       {
         "clicks": 0,
@@ -509,6 +509,6 @@
         "keys": 0
       }
     ],
-    "keys": 10077
+    "keys": 12472
   }
 }
