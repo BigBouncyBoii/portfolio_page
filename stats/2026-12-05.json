@@ -1,10 +1,10 @@
 {
-  "active_minutes": 249,
-  "app_seconds": 15661,
+  "active_minutes": 256,
+  "app_seconds": 16724,
   "apps": [
     {
       "name": "Chrome",
-      "seconds": 5537
+      "seconds": 6588
     },
     {
       "name": "VS Code",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Other",
-      "seconds": 426
+      "seconds": 438
     },
     {
       "name": "File Explorer",
@@ -31,7 +31,7 @@
       "seconds": 249
     }
   ],
-  "clicks": 2491,
+  "clicks": 2510,
   "date": "2026-12-05",
   "hours": [
     {
@@ -145,7 +145,7 @@
       "keys": 333
     },
     {
-      "clicks": 23,
+      "clicks": 42,
       "hour": 22,
       "keys": 0
     },
