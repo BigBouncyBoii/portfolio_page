@@ -1,19 +1,19 @@
 {
   "all_time": {
-    "active_minutes": 5254,
-    "app_seconds": 362030,
+    "active_minutes": 5279,
+    "app_seconds": 363674,
     "apps": [
       {
         "name": "VS Code",
-        "seconds": 153882
+        "seconds": 153892
       },
       {
         "name": "Chrome",
-        "seconds": 147101
+        "seconds": 147660
       },
       {
         "name": "Obsidian",
-        "seconds": 42075
+        "seconds": 43120
       },
       {
         "name": "Word",
@@ -21,7 +21,7 @@
       },
       {
         "name": "File Explorer",
-        "seconds": 5618
+        "seconds": 5642
       },
       {
         "name": "Other",
@@ -29,7 +29,7 @@
       },
       {
         "name": "Snipping Tool",
-        "seconds": 901
+        "seconds": 907
       },
       {
         "name": "Terminal",
@@ -44,8 +44,8 @@
         "seconds": 57
       }
     ],
-    "clicks": 41688,
-    "keys": 381888
+    "clicks": 41937,
+    "keys": 383832
   },
   "daily": [
     {
@@ -252,29 +252,29 @@
       "keys": 23238
     },
     {
-      "active_minutes": 153,
-      "app_seconds": 9460,
-      "clicks": 1634,
+      "active_minutes": 178,
+      "app_seconds": 11104,
+      "clicks": 1883,
       "date": "2026-12-06",
-      "keys": 10662
+      "keys": 12606
     }
   ],
-  "generated_at": "2026-12-06T15:17:27Z",
+  "generated_at": "2026-12-06T15:47:29Z",
   "last_30_days": {
-    "active_minutes": 5254,
-    "app_seconds": 362030,
+    "active_minutes": 5279,
+    "app_seconds": 363674,
     "apps": [
       {
         "name": "VS Code",
-        "seconds": 153882
+        "seconds": 153892
       },
       {
         "name": "Chrome",
-        "seconds": 147101
+        "seconds": 147660
       },
       {
         "name": "Obsidian",
-        "seconds": 42075
+        "seconds": 43120
       },
       {
         "name": "Word",
@@ -282,7 +282,7 @@
       },
       {
         "name": "File Explorer",
-        "seconds": 5618
+        "seconds": 5642
       },
       {
         "name": "Other",
@@ -290,7 +290,7 @@
       },
       {
         "name": "Snipping Tool",
-        "seconds": 901
+        "seconds": 907
       },
       {
         "name": "Terminal",
@@ -305,24 +305,24 @@
         "seconds": 57
       }
     ],
-    "clicks": 41688,
-    "keys": 381888
+    "clicks": 41937,
+    "keys": 383832
   },
   "last_7_days": {
-    "active_minutes": 1624,
-    "app_seconds": 106788,
+    "active_minutes": 1649,
+    "app_seconds": 108432,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 47243
+        "seconds": 47802
       },
       {
         "name": "VS Code",
-        "seconds": 34104
+        "seconds": 34114
       },
       {
         "name": "Obsidian",
-        "seconds": 15998
+        "seconds": 17043
       },
       {
         "name": "Word",
@@ -330,7 +330,7 @@
       },
       {
         "name": "File Explorer",
-        "seconds": 1901
+        "seconds": 1925
       },
       {
         "name": "Other",
@@ -338,7 +338,7 @@
       },
       {
         "name": "Snipping Tool",
-        "seconds": 424
+        "seconds": 430
       },
       {
         "name": "Terminal",
@@ -353,28 +353,28 @@
         "seconds": 17
       }
     ],
-    "clicks": 14150,
-    "keys": 120620
+    "clicks": 14399,
+    "keys": 122564
   },
   "today": {
-    "active_minutes": 153,
-    "app_seconds": 9460,
+    "active_minutes": 178,
+    "app_seconds": 11104,
     "apps": [
       {
         "name": "Obsidian",
-        "seconds": 4434
+        "seconds": 5479
       },
       {
         "name": "Chrome",
-        "seconds": 3134
+        "seconds": 3693
       },
       {
         "name": "VS Code",
-        "seconds": 1535
+        "seconds": 1545
       },
       {
         "name": "File Explorer",
-        "seconds": 275
+        "seconds": 299
       },
       {
         "name": "Other",
@@ -382,10 +382,10 @@
       },
       {
         "name": "Snipping Tool",
-        "seconds": 28
+        "seconds": 34
       }
     ],
-    "clicks": 1634,
+    "clicks": 1883,
     "date": "2026-12-06",
     "hours": [
       {
@@ -464,9 +464,9 @@
         "keys": 3670
       },
       {
-        "clicks": 183,
+        "clicks": 432,
         "hour": 15,
-        "keys": 1019
+        "keys": 2963
       },
       {
         "clicks": 0,
@@ -509,6 +509,6 @@
         "keys": 0
       }
     ],
-    "keys": 10662
+    "keys": 12606
   }
 }
