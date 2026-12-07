@@ -1,7 +1,7 @@
 {
   "all_time": {
     "active_minutes": 5661,
-    "app_seconds": 389195,
+    "app_seconds": 389333,
     "apps": [
       {
         "name": "VS Code",
@@ -13,7 +13,7 @@
       },
       {
         "name": "Obsidian",
-        "seconds": 55143
+        "seconds": 55281
       },
       {
         "name": "Word",
@@ -44,7 +44,7 @@
         "seconds": 57
       }
     ],
-    "clicks": 45258,
+    "clicks": 45259,
     "keys": 414497
   },
   "daily": [
@@ -253,16 +253,16 @@
     },
     {
       "active_minutes": 203,
-      "app_seconds": 12998,
-      "clicks": 1821,
+      "app_seconds": 13136,
+      "clicks": 1822,
       "date": "2026-12-07",
       "keys": 16374
     }
   ],
-  "generated_at": "2026-12-07T13:09:08Z",
+  "generated_at": "2026-12-07T13:39:09Z",
   "last_30_days": {
     "active_minutes": 5661,
-    "app_seconds": 389195,
+    "app_seconds": 389333,
     "apps": [
       {
         "name": "VS Code",
@@ -274,7 +274,7 @@
       },
       {
         "name": "Obsidian",
-        "seconds": 55143
+        "seconds": 55281
       },
       {
         "name": "Word",
@@ -305,12 +305,12 @@
         "seconds": 57
       }
     ],
-    "clicks": 45258,
+    "clicks": 45259,
     "keys": 414497
   },
   "last_7_days": {
     "active_minutes": 1660,
-    "app_seconds": 108926,
+    "app_seconds": 109064,
     "apps": [
       {
         "name": "Chrome",
@@ -322,7 +322,7 @@
       },
       {
         "name": "Obsidian",
-        "seconds": 28607
+        "seconds": 28745
       },
       {
         "name": "Word",
@@ -353,16 +353,16 @@
         "seconds": 11
       }
     ],
-    "clicks": 14444,
+    "clicks": 14445,
     "keys": 130751
   },
   "today": {
     "active_minutes": 203,
-    "app_seconds": 12998,
+    "app_seconds": 13136,
     "apps": [
       {
         "name": "Obsidian",
-        "seconds": 7801
+        "seconds": 7939
       },
       {
         "name": "Chrome",
@@ -385,7 +385,7 @@
         "seconds": 12
       }
     ],
-    "clicks": 1821,
+    "clicks": 1822,
     "date": "2026-12-07",
     "hours": [
       {
@@ -454,7 +454,7 @@
         "keys": 4906
       },
       {
-        "clicks": 59,
+        "clicks": 60,
         "hour": 13,
         "keys": 650
       },
