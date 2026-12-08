@@ -1,11 +1,11 @@
 {
   "all_time": {
-    "active_minutes": 6144,
-    "app_seconds": 420648,
+    "active_minutes": 6168,
+    "app_seconds": 422374,
     "apps": [
       {
         "name": "VS Code",
-        "seconds": 169521
+        "seconds": 171159
       },
       {
         "name": "Chrome",
@@ -25,7 +25,7 @@
       },
       {
         "name": "Other",
-        "seconds": 3685
+        "seconds": 3710
       },
       {
         "name": "Snipping Tool",
@@ -37,15 +37,15 @@
       },
       {
         "name": "Edge",
-        "seconds": 292
+        "seconds": 355
       },
       {
         "name": "Notepad",
         "seconds": 57
       }
     ],
-    "clicks": 48862,
-    "keys": 446405
+    "clicks": 48922,
+    "keys": 448795
   },
   "daily": [
     {
@@ -252,21 +252,21 @@
       "keys": 28094
     },
     {
-      "active_minutes": 255,
-      "app_seconds": 15977,
-      "clicks": 1998,
+      "active_minutes": 279,
+      "app_seconds": 17703,
+      "clicks": 2058,
       "date": "2026-12-08",
-      "keys": 20188
+      "keys": 22578
     }
   ],
-  "generated_at": "2026-12-08T14:47:12Z",
+  "generated_at": "2026-12-08T15:17:12Z",
   "last_30_days": {
-    "active_minutes": 6144,
-    "app_seconds": 420648,
+    "active_minutes": 6168,
+    "app_seconds": 422374,
     "apps": [
       {
         "name": "VS Code",
-        "seconds": 169521
+        "seconds": 171159
       },
       {
         "name": "Chrome",
@@ -286,7 +286,7 @@
       },
       {
         "name": "Other",
-        "seconds": 3685
+        "seconds": 3710
       },
       {
         "name": "Snipping Tool",
@@ -298,27 +298,27 @@
       },
       {
         "name": "Edge",
-        "seconds": 292
+        "seconds": 355
       },
       {
         "name": "Notepad",
         "seconds": 57
       }
     ],
-    "clicks": 48862,
-    "keys": 446405
+    "clicks": 48922,
+    "keys": 448795
   },
   "last_7_days": {
-    "active_minutes": 1774,
-    "app_seconds": 116242,
+    "active_minutes": 1798,
+    "app_seconds": 117968,
     "apps": [
+      {
+        "name": "VS Code",
+        "seconds": 38621
+      },
       {
         "name": "Chrome",
         "seconds": 37418
-      },
-      {
-        "name": "VS Code",
-        "seconds": 36983
       },
       {
         "name": "Obsidian",
@@ -334,7 +334,7 @@
       },
       {
         "name": "Other",
-        "seconds": 1036
+        "seconds": 1061
       },
       {
         "name": "Snipping Tool",
@@ -342,7 +342,7 @@
       },
       {
         "name": "Edge",
-        "seconds": 90
+        "seconds": 153
       },
       {
         "name": "Terminal",
@@ -353,12 +353,12 @@
         "seconds": 11
       }
     ],
-    "clicks": 15160,
-    "keys": 130582
+    "clicks": 15220,
+    "keys": 132972
   },
   "today": {
-    "active_minutes": 255,
-    "app_seconds": 15977,
+    "active_minutes": 279,
+    "app_seconds": 17703,
     "apps": [
       {
         "name": "Obsidian",
@@ -366,11 +366,15 @@
       },
       {
         "name": "VS Code",
-        "seconds": 5414
+        "seconds": 7052
       },
       {
         "name": "Chrome",
         "seconds": 3316
+      },
+      {
+        "name": "Edge",
+        "seconds": 66
       },
       {
         "name": "File Explorer",
@@ -378,18 +382,14 @@
       },
       {
         "name": "Other",
-        "seconds": 25
+        "seconds": 50
       },
       {
         "name": "Snipping Tool",
         "seconds": 16
-      },
-      {
-        "name": "Edge",
-        "seconds": 3
       }
     ],
-    "clicks": 1998,
+    "clicks": 2058,
     "date": "2026-12-08",
     "hours": [
       {
@@ -463,14 +463,14 @@
         "keys": 2401
       },
       {
-        "clicks": 224,
+        "clicks": 249,
         "hour": 14,
-        "keys": 5276
+        "keys": 6386
       },
       {
-        "clicks": 0,
+        "clicks": 35,
         "hour": 15,
-        "keys": 0
+        "keys": 1280
       },
       {
         "clicks": 0,
@@ -513,6 +513,6 @@
         "keys": 0
       }
     ],
-    "keys": 20188
+    "keys": 22578
   }
 }
