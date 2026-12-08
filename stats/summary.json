@@ -1,7 +1,7 @@
 {
   "all_time": {
-    "active_minutes": 6068,
-    "app_seconds": 416148,
+    "active_minutes": 6069,
+    "app_seconds": 416171,
     "apps": [
       {
         "name": "VS Code",
@@ -13,7 +13,7 @@
       },
       {
         "name": "Obsidian",
-        "seconds": 67427
+        "seconds": 67450
       },
       {
         "name": "Word",
@@ -45,7 +45,7 @@
       }
     ],
     "clicks": 48483,
-    "keys": 438728
+    "keys": 438731
   },
   "daily": [
     {
@@ -252,17 +252,17 @@
       "keys": 28094
     },
     {
-      "active_minutes": 179,
-      "app_seconds": 11477,
+      "active_minutes": 180,
+      "app_seconds": 11500,
       "clicks": 1619,
       "date": "2026-12-08",
-      "keys": 12511
+      "keys": 12514
     }
   ],
-  "generated_at": "2026-12-08T12:42:52Z",
+  "generated_at": "2026-12-08T13:17:10Z",
   "last_30_days": {
-    "active_minutes": 6068,
-    "app_seconds": 416148,
+    "active_minutes": 6069,
+    "app_seconds": 416171,
     "apps": [
       {
         "name": "VS Code",
@@ -274,7 +274,7 @@
       },
       {
         "name": "Obsidian",
-        "seconds": 67427
+        "seconds": 67450
       },
       {
         "name": "Word",
@@ -306,11 +306,11 @@
       }
     ],
     "clicks": 48483,
-    "keys": 438728
+    "keys": 438731
   },
   "last_7_days": {
-    "active_minutes": 1698,
-    "app_seconds": 111742,
+    "active_minutes": 1699,
+    "app_seconds": 111765,
     "apps": [
       {
         "name": "Chrome",
@@ -318,7 +318,7 @@
       },
       {
         "name": "Obsidian",
-        "seconds": 35537
+        "seconds": 35560
       },
       {
         "name": "VS Code",
@@ -354,15 +354,15 @@
       }
     ],
     "clicks": 14781,
-    "keys": 122905
+    "keys": 122908
   },
   "today": {
-    "active_minutes": 179,
-    "app_seconds": 11477,
+    "active_minutes": 180,
+    "app_seconds": 11500,
     "apps": [
       {
         "name": "Obsidian",
-        "seconds": 7018
+        "seconds": 7041
       },
       {
         "name": "Chrome",
@@ -460,7 +460,7 @@
       {
         "clicks": 0,
         "hour": 13,
-        "keys": 0
+        "keys": 3
       },
       {
         "clicks": 0,
@@ -513,6 +513,6 @@
         "keys": 0
       }
     ],
-    "keys": 12511
+    "keys": 12514
   }
 }
