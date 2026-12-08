@@ -1,10 +1,10 @@
 {
-  "active_minutes": 179,
-  "app_seconds": 11477,
+  "active_minutes": 180,
+  "app_seconds": 11500,
   "apps": [
     {
       "name": "Obsidian",
-      "seconds": 7018
+      "seconds": 7041
     },
     {
       "name": "Chrome",
@@ -102,7 +102,7 @@
     {
       "clicks": 0,
       "hour": 13,
-      "keys": 0
+      "keys": 3
     },
     {
       "clicks": 0,
@@ -155,5 +155,5 @@
       "keys": 0
     }
   ],
-  "keys": 12511
+  "keys": 12514
 }
