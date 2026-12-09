@@ -1,18 +1,22 @@
 {
-  "active_minutes": 49,
-  "app_seconds": 3422,
+  "active_minutes": 79,
+  "app_seconds": 5179,
   "apps": [
     {
       "name": "Obsidian",
-      "seconds": 2909
+      "seconds": 3773
     },
     {
       "name": "Chrome",
-      "seconds": 475
+      "seconds": 1239
     },
     {
       "name": "File Explorer",
-      "seconds": 33
+      "seconds": 99
+    },
+    {
+      "name": "VS Code",
+      "seconds": 62
     },
     {
       "name": "Snipping Tool",
@@ -20,10 +24,10 @@
     },
     {
       "name": "Other",
-      "seconds": 1
+      "seconds": 2
     }
   ],
-  "clicks": 361,
+  "clicks": 606,
   "date": "2026-12-09",
   "hours": [
     {
@@ -82,14 +86,14 @@
       "keys": 498
     },
     {
-      "clicks": 288,
+      "clicks": 439,
       "hour": 11,
-      "keys": 2389
+      "keys": 3609
     },
     {
-      "clicks": 0,
+      "clicks": 94,
       "hour": 12,
-      "keys": 0
+      "keys": 830
     },
     {
       "clicks": 0,
@@ -147,5 +151,5 @@
       "keys": 0
     }
   ],
-  "keys": 2887
+  "keys": 4937
 }
