@@ -1,7 +1,7 @@
 {
   "all_time": {
-    "active_minutes": 6691,
-    "app_seconds": 456629,
+    "active_minutes": 6695,
+    "app_seconds": 456932,
     "apps": [
       {
         "name": "VS Code",
@@ -9,7 +9,7 @@
       },
       {
         "name": "Chrome",
-        "seconds": 176533
+        "seconds": 176836
       },
       {
         "name": "Obsidian",
@@ -44,8 +44,8 @@
         "seconds": 57
       }
     ],
-    "clicks": 53289,
-    "keys": 487249
+    "clicks": 53320,
+    "keys": 487265
   },
   "daily": [
     {
@@ -252,17 +252,17 @@
       "keys": 33828
     },
     {
-      "active_minutes": 378,
-      "app_seconds": 24483,
-      "clicks": 3409,
+      "active_minutes": 382,
+      "app_seconds": 24786,
+      "clicks": 3440,
       "date": "2026-12-09",
-      "keys": 27204
+      "keys": 27220
     }
   ],
-  "generated_at": "2026-12-09T18:59:50Z",
+  "generated_at": "2026-12-09T20:37:15Z",
   "last_30_days": {
-    "active_minutes": 6691,
-    "app_seconds": 456629,
+    "active_minutes": 6695,
+    "app_seconds": 456932,
     "apps": [
       {
         "name": "VS Code",
@@ -270,7 +270,7 @@
       },
       {
         "name": "Chrome",
-        "seconds": 176533
+        "seconds": 176836
       },
       {
         "name": "Obsidian",
@@ -305,16 +305,16 @@
         "seconds": 57
       }
     ],
-    "clicks": 53289,
-    "keys": 487249
+    "clicks": 53320,
+    "keys": 487265
   },
   "last_7_days": {
-    "active_minutes": 2240,
-    "app_seconds": 146606,
+    "active_minutes": 2244,
+    "app_seconds": 146909,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 48450
+        "seconds": 48753
       },
       {
         "name": "Obsidian",
@@ -353,12 +353,12 @@
         "seconds": 11
       }
     ],
-    "clicks": 18910,
-    "keys": 165038
+    "clicks": 18941,
+    "keys": 165054
   },
   "today": {
-    "active_minutes": 378,
-    "app_seconds": 24483,
+    "active_minutes": 382,
+    "app_seconds": 24786,
     "apps": [
       {
         "name": "Obsidian",
@@ -366,7 +366,7 @@
       },
       {
         "name": "Chrome",
-        "seconds": 9456
+        "seconds": 9759
       },
       {
         "name": "VS Code",
@@ -385,7 +385,7 @@
         "seconds": 39
       }
     ],
-    "clicks": 3409,
+    "clicks": 3440,
     "date": "2026-12-09",
     "hours": [
       {
@@ -484,14 +484,14 @@
         "keys": 1753
       },
       {
-        "clicks": 0,
+        "clicks": 15,
         "hour": 19,
-        "keys": 0
+        "keys": 11
       },
       {
-        "clicks": 0,
+        "clicks": 16,
         "hour": 20,
-        "keys": 0
+        "keys": 5
       },
       {
         "clicks": 0,
@@ -509,6 +509,6 @@
         "keys": 0
       }
     ],
-    "keys": 27204
+    "keys": 27220
   }
 }
