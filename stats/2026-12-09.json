@@ -1,8 +1,21 @@
 {
-  "active_minutes": 0,
-  "app_seconds": 0,
-  "apps": [],
-  "clicks": 0,
+  "active_minutes": 1,
+  "app_seconds": 4,
+  "apps": [
+    {
+      "name": "Obsidian",
+      "seconds": 2
+    },
+    {
+      "name": "File Explorer",
+      "seconds": 1
+    },
+    {
+      "name": "Other",
+      "seconds": 1
+    }
+  ],
+  "clicks": 2,
   "date": "2026-12-09",
   "hours": [
     {
@@ -56,7 +69,7 @@
       "keys": 0
     },
     {
-      "clicks": 0,
+      "clicks": 2,
       "hour": 10,
       "keys": 0
     },
