@@ -1,6 +1,6 @@
 {
-  "active_minutes": 405,
-  "app_seconds": 27620,
+  "active_minutes": 419,
+  "app_seconds": 28642,
   "apps": [
     {
       "name": "Obsidian",
@@ -8,7 +8,7 @@
     },
     {
       "name": "Chrome",
-      "seconds": 8817
+      "seconds": 9839
     },
     {
       "name": "VS Code",
@@ -31,7 +31,7 @@
       "seconds": 18
     }
   ],
-  "clicks": 2220,
+  "clicks": 2304,
   "date": "2026-12-10",
   "hours": [
     {
@@ -150,10 +150,10 @@
       "keys": 88
     },
     {
-      "clicks": 47,
+      "clicks": 131,
       "hour": 23,
-      "keys": 87
+      "keys": 331
     }
   ],
-  "keys": 32259
+  "keys": 32503
 }
