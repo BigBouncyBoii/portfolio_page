@@ -1,7 +1,7 @@
 {
   "all_time": {
-    "active_minutes": 7376,
-    "app_seconds": 502916,
+    "active_minutes": 7379,
+    "app_seconds": 503183,
     "apps": [
       {
         "name": "Chrome",
@@ -13,7 +13,7 @@
       },
       {
         "name": "Obsidian",
-        "seconds": 99686
+        "seconds": 99953
       },
       {
         "name": "Word",
@@ -44,8 +44,8 @@
         "seconds": 407
       }
     ],
-    "clicks": 57981,
-    "keys": 537389
+    "clicks": 57999,
+    "keys": 537391
   },
   "daily": [
     {
@@ -252,17 +252,17 @@
       "keys": 32503
     },
     {
-      "active_minutes": 162,
-      "app_seconds": 10328,
-      "clicks": 1524,
+      "active_minutes": 165,
+      "app_seconds": 10595,
+      "clicks": 1542,
       "date": "2026-12-11",
-      "keys": 11867
+      "keys": 11869
     }
   ],
-  "generated_at": "2026-12-11T13:18:33Z",
+  "generated_at": "2026-12-11T13:48:34Z",
   "last_30_days": {
-    "active_minutes": 7376,
-    "app_seconds": 502916,
+    "active_minutes": 7379,
+    "app_seconds": 503183,
     "apps": [
       {
         "name": "Chrome",
@@ -274,7 +274,7 @@
       },
       {
         "name": "Obsidian",
-        "seconds": 99686
+        "seconds": 99953
       },
       {
         "name": "Word",
@@ -305,16 +305,16 @@
         "seconds": 407
       }
     ],
-    "clicks": 57981,
-    "keys": 537389
+    "clicks": 57999,
+    "keys": 537391
   },
   "last_7_days": {
-    "active_minutes": 2531,
-    "app_seconds": 167070,
+    "active_minutes": 2534,
+    "app_seconds": 167337,
     "apps": [
       {
         "name": "Obsidian",
-        "seconds": 64340
+        "seconds": 64607
       },
       {
         "name": "Chrome",
@@ -349,16 +349,16 @@
         "seconds": 372
       }
     ],
-    "clicks": 20437,
-    "keys": 189401
+    "clicks": 20455,
+    "keys": 189403
   },
   "today": {
-    "active_minutes": 162,
-    "app_seconds": 10328,
+    "active_minutes": 165,
+    "app_seconds": 10595,
     "apps": [
       {
         "name": "Obsidian",
-        "seconds": 5524
+        "seconds": 5791
       },
       {
         "name": "Chrome",
@@ -381,7 +381,7 @@
         "seconds": 12
       }
     ],
-    "clicks": 1524,
+    "clicks": 1542,
     "date": "2026-12-11",
     "hours": [
       {
@@ -450,9 +450,9 @@
         "keys": 3511
       },
       {
-        "clicks": 0,
+        "clicks": 18,
         "hour": 13,
-        "keys": 0
+        "keys": 2
       },
       {
         "clicks": 0,
@@ -505,6 +505,6 @@
         "keys": 0
       }
     ],
-    "keys": 11867
+    "keys": 11869
   }
 }
