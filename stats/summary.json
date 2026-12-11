@@ -1,11 +1,11 @@
 {
   "all_time": {
-    "active_minutes": 7292,
-    "app_seconds": 497452,
+    "active_minutes": 7318,
+    "app_seconds": 499117,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 194057
+        "seconds": 194762
       },
       {
         "name": "VS Code",
@@ -13,7 +13,7 @@
       },
       {
         "name": "Obsidian",
-        "seconds": 96496
+        "seconds": 97436
       },
       {
         "name": "Word",
@@ -21,7 +21,7 @@
       },
       {
         "name": "File Explorer",
-        "seconds": 6854
+        "seconds": 6862
       },
       {
         "name": "Other",
@@ -29,7 +29,7 @@
       },
       {
         "name": "Snipping Tool",
-        "seconds": 1215
+        "seconds": 1227
       },
       {
         "name": "PowerPoint",
@@ -44,8 +44,8 @@
         "seconds": 407
       }
     ],
-    "clicks": 57093,
-    "keys": 531203
+    "clicks": 57327,
+    "keys": 532866
   },
   "daily": [
     {
@@ -252,21 +252,21 @@
       "keys": 32503
     },
     {
-      "active_minutes": 78,
-      "app_seconds": 4864,
-      "clicks": 636,
+      "active_minutes": 104,
+      "app_seconds": 6529,
+      "clicks": 870,
       "date": "2026-12-11",
-      "keys": 5681
+      "keys": 7344
     }
   ],
-  "generated_at": "2026-12-11T11:18:28Z",
+  "generated_at": "2026-12-11T11:48:30Z",
   "last_30_days": {
-    "active_minutes": 7292,
-    "app_seconds": 497452,
+    "active_minutes": 7318,
+    "app_seconds": 499117,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 194057
+        "seconds": 194762
       },
       {
         "name": "VS Code",
@@ -274,7 +274,7 @@
       },
       {
         "name": "Obsidian",
-        "seconds": 96496
+        "seconds": 97436
       },
       {
         "name": "Word",
@@ -282,7 +282,7 @@
       },
       {
         "name": "File Explorer",
-        "seconds": 6854
+        "seconds": 6862
       },
       {
         "name": "Other",
@@ -290,7 +290,7 @@
       },
       {
         "name": "Snipping Tool",
-        "seconds": 1215
+        "seconds": 1227
       },
       {
         "name": "PowerPoint",
@@ -305,20 +305,20 @@
         "seconds": 407
       }
     ],
-    "clicks": 57093,
-    "keys": 531203
+    "clicks": 57327,
+    "keys": 532866
   },
   "last_7_days": {
-    "active_minutes": 2447,
-    "app_seconds": 161606,
+    "active_minutes": 2473,
+    "app_seconds": 163271,
     "apps": [
       {
         "name": "Obsidian",
-        "seconds": 61150
+        "seconds": 62090
       },
       {
         "name": "Chrome",
-        "seconds": 56678
+        "seconds": 57383
       },
       {
         "name": "VS Code",
@@ -330,7 +330,7 @@
       },
       {
         "name": "File Explorer",
-        "seconds": 1861
+        "seconds": 1869
       },
       {
         "name": "Other",
@@ -342,27 +342,27 @@
       },
       {
         "name": "Snipping Tool",
-        "seconds": 591
+        "seconds": 603
       },
       {
         "name": "Edge",
         "seconds": 372
       }
     ],
-    "clicks": 19549,
-    "keys": 183215
+    "clicks": 19783,
+    "keys": 184878
   },
   "today": {
-    "active_minutes": 78,
-    "app_seconds": 4864,
+    "active_minutes": 104,
+    "app_seconds": 6529,
     "apps": [
       {
         "name": "Obsidian",
-        "seconds": 2334
+        "seconds": 3274
       },
       {
         "name": "Chrome",
-        "seconds": 2221
+        "seconds": 2926
       },
       {
         "name": "VS Code",
@@ -370,18 +370,18 @@
       },
       {
         "name": "Snipping Tool",
-        "seconds": 29
+        "seconds": 41
       },
       {
         "name": "File Explorer",
-        "seconds": 11
+        "seconds": 19
       },
       {
         "name": "Other",
         "seconds": 11
       }
     ],
-    "clicks": 636,
+    "clicks": 870,
     "date": "2026-12-11",
     "hours": [
       {
@@ -440,9 +440,9 @@
         "keys": 0
       },
       {
-        "clicks": 0,
+        "clicks": 234,
         "hour": 11,
-        "keys": 0
+        "keys": 1663
       },
       {
         "clicks": 0,
@@ -505,6 +505,6 @@
         "keys": 0
       }
     ],
-    "keys": 5681
+    "keys": 7344
   }
 }
