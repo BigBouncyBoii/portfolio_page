@@ -1,11 +1,11 @@
 {
   "all_time": {
-    "active_minutes": 7762,
-    "app_seconds": 530594,
+    "active_minutes": 7767,
+    "app_seconds": 531319,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 203493
+        "seconds": 204218
       },
       {
         "name": "VS Code",
@@ -44,7 +44,7 @@
         "seconds": 407
       }
     ],
-    "clicks": 60915,
+    "clicks": 60921,
     "keys": 558770
   },
   "daily": [
@@ -252,21 +252,21 @@
       "keys": 18488
     },
     {
-      "active_minutes": 273,
-      "app_seconds": 18502,
-      "clicks": 2259,
+      "active_minutes": 278,
+      "app_seconds": 19227,
+      "clicks": 2265,
       "date": "2026-12-12",
       "keys": 14760
     }
   ],
-  "generated_at": "2026-12-12T22:49:34Z",
+  "generated_at": "2026-12-12T23:19:35Z",
   "last_30_days": {
-    "active_minutes": 7762,
-    "app_seconds": 530594,
+    "active_minutes": 7767,
+    "app_seconds": 531319,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 203493
+        "seconds": 204218
       },
       {
         "name": "VS Code",
@@ -305,12 +305,12 @@
         "seconds": 407
       }
     ],
-    "clicks": 60915,
+    "clicks": 60921,
     "keys": 558770
   },
   "last_7_days": {
-    "active_minutes": 2661,
-    "app_seconds": 178024,
+    "active_minutes": 2666,
+    "app_seconds": 178749,
     "apps": [
       {
         "name": "Obsidian",
@@ -318,7 +318,7 @@
       },
       {
         "name": "Chrome",
-        "seconds": 59526
+        "seconds": 60251
       },
       {
         "name": "VS Code",
@@ -353,16 +353,20 @@
         "seconds": 341
       }
     ],
-    "clicks": 20861,
+    "clicks": 20867,
     "keys": 187544
   },
   "today": {
-    "active_minutes": 273,
-    "app_seconds": 18502,
+    "active_minutes": 278,
+    "app_seconds": 19227,
     "apps": [
       {
         "name": "Obsidian",
         "seconds": 8332
+      },
+      {
+        "name": "Chrome",
+        "seconds": 3767
       },
       {
         "name": "VS Code",
@@ -371,10 +375,6 @@
       {
         "name": "Word",
         "seconds": 3085
-      },
-      {
-        "name": "Chrome",
-        "seconds": 3042
       },
       {
         "name": "Excel",
@@ -397,7 +397,7 @@
         "seconds": 3
       }
     ],
-    "clicks": 2259,
+    "clicks": 2265,
     "date": "2026-12-12",
     "hours": [
       {
@@ -516,7 +516,7 @@
         "keys": 3
       },
       {
-        "clicks": 0,
+        "clicks": 6,
         "hour": 23,
         "keys": 0
       }
