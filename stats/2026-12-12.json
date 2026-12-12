@@ -1,6 +1,6 @@
 {
-  "active_minutes": 269,
-  "app_seconds": 18153,
+  "active_minutes": 273,
+  "app_seconds": 18502,
   "apps": [
     {
       "name": "Obsidian",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Chrome",
-      "seconds": 2693
+      "seconds": 3042
     },
     {
       "name": "Excel",
@@ -39,7 +39,7 @@
       "seconds": 3
     }
   ],
-  "clicks": 2238,
+  "clicks": 2259,
   "date": "2026-12-12",
   "hours": [
     {
@@ -153,9 +153,9 @@
       "keys": 0
     },
     {
-      "clicks": 0,
+      "clicks": 21,
       "hour": 22,
-      "keys": 0
+      "keys": 3
     },
     {
       "clicks": 0,
@@ -163,5 +163,5 @@
       "keys": 0
     }
   ],
-  "keys": 14757
+  "keys": 14760
 }
