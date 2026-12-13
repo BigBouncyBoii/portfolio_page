@@ -1,10 +1,10 @@
 {
-  "active_minutes": 256,
-  "app_seconds": 17601,
+  "active_minutes": 284,
+  "app_seconds": 19389,
   "apps": [
     {
       "name": "Chrome",
-      "seconds": 10093
+      "seconds": 11881
     },
     {
       "name": "Obsidian",
@@ -35,7 +35,7 @@
       "seconds": 5
     }
   ],
-  "clicks": 1755,
+  "clicks": 1978,
   "date": "2026-12-13",
   "hours": [
     {
@@ -124,14 +124,14 @@
       "keys": 2540
     },
     {
-      "clicks": 2,
+      "clicks": 160,
       "hour": 17,
-      "keys": 2
+      "keys": 420
     },
     {
-      "clicks": 0,
+      "clicks": 65,
       "hour": 18,
-      "keys": 0
+      "keys": 438
     },
     {
       "clicks": 0,
@@ -159,5 +159,5 @@
       "keys": 0
     }
   ],
-  "keys": 19226
+  "keys": 20082
 }
