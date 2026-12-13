@@ -1,10 +1,10 @@
 {
-  "active_minutes": 375,
-  "app_seconds": 25946,
+  "active_minutes": 394,
+  "app_seconds": 27229,
   "apps": [
     {
       "name": "Chrome",
-      "seconds": 15886
+      "seconds": 17165
     },
     {
       "name": "Obsidian",
@@ -20,7 +20,7 @@
     },
     {
       "name": "File Explorer",
-      "seconds": 255
+      "seconds": 259
     },
     {
       "name": "Terminal",
@@ -35,7 +35,7 @@
       "seconds": 7
     }
   ],
-  "clicks": 2595,
+  "clicks": 2673,
   "date": "2026-12-13",
   "hours": [
     {
@@ -139,9 +139,9 @@
       "keys": 2259
     },
     {
-      "clicks": 31,
+      "clicks": 109,
       "hour": 20,
-      "keys": 780
+      "keys": 1502
     },
     {
       "clicks": 0,
@@ -159,5 +159,5 @@
       "keys": 0
     }
   ],
-  "keys": 26049
+  "keys": 26771
 }
