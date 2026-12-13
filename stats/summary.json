@@ -1,11 +1,11 @@
 {
   "all_time": {
-    "active_minutes": 8024,
-    "app_seconds": 549044,
+    "active_minutes": 8052,
+    "app_seconds": 550832,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 214435
+        "seconds": 216223
       },
       {
         "name": "VS Code",
@@ -44,8 +44,8 @@
         "seconds": 412
       }
     ],
-    "clicks": 62678,
-    "keys": 577996
+    "clicks": 62901,
+    "keys": 578852
   },
   "daily": [
     {
@@ -252,21 +252,21 @@
       "keys": 14760
     },
     {
-      "active_minutes": 256,
-      "app_seconds": 17601,
-      "clicks": 1755,
+      "active_minutes": 284,
+      "app_seconds": 19389,
+      "clicks": 1978,
       "date": "2026-12-13",
-      "keys": 19226
+      "keys": 20082
     }
   ],
-  "generated_at": "2026-12-13T17:41:59Z",
+  "generated_at": "2026-12-13T18:12:01Z",
   "last_30_days": {
-    "active_minutes": 8024,
-    "app_seconds": 549044,
+    "active_minutes": 8052,
+    "app_seconds": 550832,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 214435
+        "seconds": 216223
       },
       {
         "name": "VS Code",
@@ -305,12 +305,12 @@
         "seconds": 412
       }
     ],
-    "clicks": 62678,
-    "keys": 577996
+    "clicks": 62901,
+    "keys": 578852
   },
   "last_7_days": {
-    "active_minutes": 2566,
-    "app_seconds": 172847,
+    "active_minutes": 2594,
+    "app_seconds": 174635,
     "apps": [
       {
         "name": "Obsidian",
@@ -318,7 +318,7 @@
       },
       {
         "name": "Chrome",
-        "seconds": 63908
+        "seconds": 65696
       },
       {
         "name": "VS Code",
@@ -353,16 +353,16 @@
         "seconds": 341
       }
     ],
-    "clicks": 19241,
-    "keys": 179873
+    "clicks": 19464,
+    "keys": 180729
   },
   "today": {
-    "active_minutes": 256,
-    "app_seconds": 17601,
+    "active_minutes": 284,
+    "app_seconds": 19389,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 10093
+        "seconds": 11881
       },
       {
         "name": "Obsidian",
@@ -393,7 +393,7 @@
         "seconds": 5
       }
     ],
-    "clicks": 1755,
+    "clicks": 1978,
     "date": "2026-12-13",
     "hours": [
       {
@@ -482,14 +482,14 @@
         "keys": 2540
       },
       {
-        "clicks": 2,
+        "clicks": 160,
         "hour": 17,
-        "keys": 2
+        "keys": 420
       },
       {
-        "clicks": 0,
+        "clicks": 65,
         "hour": 18,
-        "keys": 0
+        "keys": 438
       },
       {
         "clicks": 0,
@@ -517,6 +517,6 @@
         "keys": 0
       }
     ],
-    "keys": 19226
+    "keys": 20082
   }
 }
