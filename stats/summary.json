@@ -1,11 +1,11 @@
 {
   "all_time": {
-    "active_minutes": 8475,
-    "app_seconds": 579837,
+    "active_minutes": 8486,
+    "app_seconds": 580821,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 232991
+        "seconds": 233975
       },
       {
         "name": "VS Code",
@@ -44,8 +44,8 @@
         "seconds": 560
       }
     ],
-    "clicks": 65772,
-    "keys": 602242
+    "clicks": 65829,
+    "keys": 602299
   },
   "daily": [
     {
@@ -252,21 +252,21 @@
       "keys": 28591
     },
     {
-      "active_minutes": 256,
-      "app_seconds": 17224,
-      "clicks": 1746,
+      "active_minutes": 267,
+      "app_seconds": 18208,
+      "clicks": 1803,
       "date": "2026-12-14",
-      "keys": 14881
+      "keys": 14938
     }
   ],
-  "generated_at": "2026-12-14T21:54:29Z",
+  "generated_at": "2026-12-14T22:24:30Z",
   "last_30_days": {
-    "active_minutes": 8475,
-    "app_seconds": 579837,
+    "active_minutes": 8486,
+    "app_seconds": 580821,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 232991
+        "seconds": 233975
       },
       {
         "name": "VS Code",
@@ -305,16 +305,16 @@
         "seconds": 560
       }
     ],
-    "clicks": 65772,
-    "keys": 602242
+    "clicks": 65829,
+    "keys": 602299
   },
   "last_7_days": {
-    "active_minutes": 2586,
-    "app_seconds": 175166,
+    "active_minutes": 2597,
+    "app_seconds": 176150,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 72834
+        "seconds": 73818
       },
       {
         "name": "Obsidian",
@@ -353,16 +353,16 @@
         "seconds": 395
       }
     ],
-    "clicks": 18908,
-    "keys": 176025
+    "clicks": 18965,
+    "keys": 176082
   },
   "today": {
-    "active_minutes": 256,
-    "app_seconds": 17224,
+    "active_minutes": 267,
+    "app_seconds": 18208,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 9080
+        "seconds": 10064
       },
       {
         "name": "VS Code",
@@ -397,7 +397,7 @@
         "seconds": 14
       }
     ],
-    "clicks": 1746,
+    "clicks": 1803,
     "date": "2026-12-14",
     "hours": [
       {
@@ -506,14 +506,14 @@
         "keys": 0
       },
       {
-        "clicks": 36,
+        "clicks": 44,
         "hour": 21,
-        "keys": 42
+        "keys": 43
       },
       {
-        "clicks": 0,
+        "clicks": 49,
         "hour": 22,
-        "keys": 0
+        "keys": 56
       },
       {
         "clicks": 0,
@@ -521,6 +521,6 @@
         "keys": 0
       }
     ],
-    "keys": 14881
+    "keys": 14938
   }
 }
