@@ -1,11 +1,11 @@
 {
   "all_time": {
-    "active_minutes": 8319,
-    "app_seconds": 569482,
+    "active_minutes": 8320,
+    "app_seconds": 569601,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 228314
+        "seconds": 228433
       },
       {
         "name": "VS Code",
@@ -45,7 +45,7 @@
       }
     ],
     "clicks": 64688,
-    "keys": 593491
+    "keys": 593492
   },
   "daily": [
     {
@@ -252,21 +252,21 @@
       "keys": 28591
     },
     {
-      "active_minutes": 100,
-      "app_seconds": 6869,
+      "active_minutes": 101,
+      "app_seconds": 6988,
       "clicks": 662,
       "date": "2026-12-14",
-      "keys": 6130
+      "keys": 6131
     }
   ],
-  "generated_at": "2026-12-14T12:23:56Z",
+  "generated_at": "2026-12-14T12:53:57Z",
   "last_30_days": {
-    "active_minutes": 8319,
-    "app_seconds": 569482,
+    "active_minutes": 8320,
+    "app_seconds": 569601,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 228314
+        "seconds": 228433
       },
       {
         "name": "VS Code",
@@ -306,15 +306,15 @@
       }
     ],
     "clicks": 64688,
-    "keys": 593491
+    "keys": 593492
   },
   "last_7_days": {
-    "active_minutes": 2430,
-    "app_seconds": 164811,
+    "active_minutes": 2431,
+    "app_seconds": 164930,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 68157
+        "seconds": 68276
       },
       {
         "name": "Obsidian",
@@ -354,15 +354,15 @@
       }
     ],
     "clicks": 17824,
-    "keys": 167274
+    "keys": 167275
   },
   "today": {
-    "active_minutes": 100,
-    "app_seconds": 6869,
+    "active_minutes": 101,
+    "app_seconds": 6988,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 4403
+        "seconds": 4522
       },
       {
         "name": "Obsidian",
@@ -455,7 +455,7 @@
       {
         "clicks": 155,
         "hour": 12,
-        "keys": 471
+        "keys": 472
       },
       {
         "clicks": 0,
@@ -513,6 +513,6 @@
         "keys": 0
       }
     ],
-    "keys": 6130
+    "keys": 6131
   }
 }
