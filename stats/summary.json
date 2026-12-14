@@ -1,15 +1,15 @@
 {
   "all_time": {
-    "active_minutes": 8344,
-    "app_seconds": 571014,
+    "active_minutes": 8362,
+    "app_seconds": 572239,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 229317
+        "seconds": 229689
       },
       {
         "name": "VS Code",
-        "seconds": 192958
+        "seconds": 193572
       },
       {
         "name": "Obsidian",
@@ -21,11 +21,11 @@
       },
       {
         "name": "File Explorer",
-        "seconds": 7470
+        "seconds": 7530
       },
       {
         "name": "Other",
-        "seconds": 5671
+        "seconds": 5683
       },
       {
         "name": "Snipping Tool",
@@ -33,19 +33,19 @@
       },
       {
         "name": "PowerPoint",
-        "seconds": 805
+        "seconds": 822
       },
       {
         "name": "Edge",
-        "seconds": 670
+        "seconds": 672
       },
       {
-        "name": "Terminal",
-        "seconds": 486
+        "name": "Excel",
+        "seconds": 560
       }
     ],
-    "clicks": 64806,
-    "keys": 594500
+    "clicks": 65039,
+    "keys": 595110
   },
   "daily": [
     {
@@ -252,25 +252,25 @@
       "keys": 28591
     },
     {
-      "active_minutes": 125,
-      "app_seconds": 8401,
-      "clicks": 780,
+      "active_minutes": 143,
+      "app_seconds": 9626,
+      "clicks": 1013,
       "date": "2026-12-14",
-      "keys": 7139
+      "keys": 7749
     }
   ],
-  "generated_at": "2026-12-14T13:51:54Z",
+  "generated_at": "2026-12-14T14:21:56Z",
   "last_30_days": {
-    "active_minutes": 8344,
-    "app_seconds": 571014,
+    "active_minutes": 8362,
+    "app_seconds": 572239,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 229317
+        "seconds": 229689
       },
       {
         "name": "VS Code",
-        "seconds": 192958
+        "seconds": 193572
       },
       {
         "name": "Obsidian",
@@ -282,11 +282,11 @@
       },
       {
         "name": "File Explorer",
-        "seconds": 7470
+        "seconds": 7530
       },
       {
         "name": "Other",
-        "seconds": 5671
+        "seconds": 5683
       },
       {
         "name": "Snipping Tool",
@@ -294,27 +294,27 @@
       },
       {
         "name": "PowerPoint",
-        "seconds": 805
+        "seconds": 822
       },
       {
         "name": "Edge",
-        "seconds": 670
+        "seconds": 672
       },
       {
-        "name": "Terminal",
-        "seconds": 486
+        "name": "Excel",
+        "seconds": 560
       }
     ],
-    "clicks": 64806,
-    "keys": 594500
+    "clicks": 65039,
+    "keys": 595110
   },
   "last_7_days": {
-    "active_minutes": 2455,
-    "app_seconds": 166343,
+    "active_minutes": 2473,
+    "app_seconds": 167568,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 69160
+        "seconds": 69532
       },
       {
         "name": "Obsidian",
@@ -322,7 +322,7 @@
       },
       {
         "name": "VS Code",
-        "seconds": 28851
+        "seconds": 29465
       },
       {
         "name": "Word",
@@ -330,19 +330,19 @@
       },
       {
         "name": "Other",
-        "seconds": 2011
+        "seconds": 2023
       },
       {
         "name": "File Explorer",
-        "seconds": 1334
+        "seconds": 1394
       },
       {
         "name": "PowerPoint",
-        "seconds": 805
+        "seconds": 822
       },
       {
         "name": "Excel",
-        "seconds": 412
+        "seconds": 560
       },
       {
         "name": "Snipping Tool",
@@ -350,19 +350,19 @@
       },
       {
         "name": "Edge",
-        "seconds": 381
+        "seconds": 383
       }
     ],
-    "clicks": 17942,
-    "keys": 168283
+    "clicks": 18175,
+    "keys": 168893
   },
   "today": {
-    "active_minutes": 125,
-    "app_seconds": 8401,
+    "active_minutes": 143,
+    "app_seconds": 9626,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 5406
+        "seconds": 5778
       },
       {
         "name": "Obsidian",
@@ -370,26 +370,34 @@
       },
       {
         "name": "VS Code",
-        "seconds": 1002
-      },
-      {
-        "name": "File Explorer",
-        "seconds": 100
+        "seconds": 1616
       },
       {
         "name": "Excel",
-        "seconds": 71
+        "seconds": 219
+      },
+      {
+        "name": "File Explorer",
+        "seconds": 160
+      },
+      {
+        "name": "Other",
+        "seconds": 22
+      },
+      {
+        "name": "PowerPoint",
+        "seconds": 17
       },
       {
         "name": "Snipping Tool",
         "seconds": 11
       },
       {
-        "name": "Other",
-        "seconds": 10
+        "name": "Edge",
+        "seconds": 2
       }
     ],
-    "clicks": 780,
+    "clicks": 1013,
     "date": "2026-12-14",
     "hours": [
       {
@@ -458,14 +466,14 @@
         "keys": 472
       },
       {
-        "clicks": 118,
+        "clicks": 140,
         "hour": 13,
         "keys": 1008
       },
       {
-        "clicks": 0,
+        "clicks": 211,
         "hour": 14,
-        "keys": 0
+        "keys": 610
       },
       {
         "clicks": 0,
@@ -513,6 +521,6 @@
         "keys": 0
       }
     ],
-    "keys": 7139
+    "keys": 7749
   }
 }
