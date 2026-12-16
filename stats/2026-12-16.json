@@ -1,6 +1,6 @@
 {
   "active_minutes": 127,
-  "app_seconds": 8550,
+  "app_seconds": 8576,
   "apps": [
     {
       "name": "Chrome",
@@ -8,7 +8,7 @@
     },
     {
       "name": "VS Code",
-      "seconds": 2757
+      "seconds": 2783
     },
     {
       "name": "Obsidian",
