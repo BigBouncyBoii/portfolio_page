@@ -1,11 +1,11 @@
 {
   "all_time": {
-    "active_minutes": 9461,
-    "app_seconds": 647785,
+    "active_minutes": 9463,
+    "app_seconds": 648022,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 257075
+        "seconds": 257312
       },
       {
         "name": "VS Code",
@@ -44,8 +44,8 @@
         "seconds": 560
       }
     ],
-    "clicks": 72484,
-    "keys": 659745
+    "clicks": 72496,
+    "keys": 659761
   },
   "daily": [
     {
@@ -252,21 +252,21 @@
       "keys": 13040
     },
     {
-      "active_minutes": 277,
-      "app_seconds": 18303,
-      "clicks": 2224,
+      "active_minutes": 279,
+      "app_seconds": 18540,
+      "clicks": 2236,
       "date": "2026-12-17",
-      "keys": 14220
+      "keys": 14236
     }
   ],
-  "generated_at": "2026-12-17T22:33:20Z",
+  "generated_at": "2026-12-17T23:03:21Z",
   "last_30_days": {
-    "active_minutes": 9460,
-    "app_seconds": 647771,
+    "active_minutes": 9462,
+    "app_seconds": 648008,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 257075
+        "seconds": 257312
       },
       {
         "name": "VS Code",
@@ -305,16 +305,16 @@
         "seconds": 560
       }
     ],
-    "clicks": 72484,
-    "keys": 659687
+    "clicks": 72496,
+    "keys": 659703
   },
   "last_7_days": {
-    "active_minutes": 2247,
-    "app_seconds": 155197,
+    "active_minutes": 2249,
+    "app_seconds": 155434,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 65239
+        "seconds": 65476
       },
       {
         "name": "VS Code",
@@ -353,12 +353,12 @@
         "seconds": 79
       }
     ],
-    "clicks": 16027,
-    "keys": 134223
+    "clicks": 16039,
+    "keys": 134239
   },
   "today": {
-    "active_minutes": 277,
-    "app_seconds": 18303,
+    "active_minutes": 279,
+    "app_seconds": 18540,
     "apps": [
       {
         "name": "VS Code",
@@ -370,7 +370,7 @@
       },
       {
         "name": "Chrome",
-        "seconds": 3547
+        "seconds": 3784
       },
       {
         "name": "File Explorer",
@@ -389,7 +389,7 @@
         "seconds": 29
       }
     ],
-    "clicks": 2224,
+    "clicks": 2236,
     "date": "2026-12-17",
     "hours": [
       {
@@ -503,9 +503,9 @@
         "keys": 0
       },
       {
-        "clicks": 70,
+        "clicks": 82,
         "hour": 22,
-        "keys": 557
+        "keys": 573
       },
       {
         "clicks": 0,
@@ -513,6 +513,6 @@
         "keys": 0
       }
     ],
-    "keys": 14220
+    "keys": 14236
   }
 }
