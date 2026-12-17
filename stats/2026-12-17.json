@@ -1,33 +1,33 @@
 {
-  "active_minutes": 89,
-  "app_seconds": 5347,
+  "active_minutes": 103,
+  "app_seconds": 6130,
   "apps": [
     {
       "name": "Word",
-      "seconds": 2819
+      "seconds": 2968
     },
     {
       "name": "VS Code",
-      "seconds": 1827
+      "seconds": 2005
     },
     {
       "name": "Chrome",
-      "seconds": 475
+      "seconds": 883
     },
     {
       "name": "File Explorer",
-      "seconds": 175
+      "seconds": 213
     },
     {
       "name": "Other",
-      "seconds": 30
+      "seconds": 32
     },
     {
       "name": "Obsidian",
-      "seconds": 21
+      "seconds": 29
     }
   ],
-  "clicks": 862,
+  "clicks": 985,
   "date": "2026-12-17",
   "hours": [
     {
@@ -41,9 +41,9 @@
       "keys": 3726
     },
     {
-      "clicks": 1,
+      "clicks": 124,
       "hour": 2,
-      "keys": 0
+      "keys": 762
     },
     {
       "clicks": 0,
@@ -151,5 +151,5 @@
       "keys": 0
     }
   ],
-  "keys": 5476
+  "keys": 6238
 }
