@@ -1,7 +1,7 @@
 {
   "all_time": {
-    "active_minutes": 9514,
-    "app_seconds": 651632,
+    "active_minutes": 9522,
+    "app_seconds": 652654,
     "apps": [
       {
         "name": "Chrome",
@@ -9,7 +9,7 @@
       },
       {
         "name": "VS Code",
-        "seconds": 225469
+        "seconds": 226491
       },
       {
         "name": "Obsidian",
@@ -44,8 +44,8 @@
         "seconds": 560
       }
     ],
-    "clicks": 72740,
-    "keys": 662482
+    "clicks": 72772,
+    "keys": 662943
   },
   "daily": [
     {
@@ -252,17 +252,17 @@
       "keys": 14236
     },
     {
-      "active_minutes": 51,
-      "app_seconds": 3610,
-      "clicks": 244,
+      "active_minutes": 59,
+      "app_seconds": 4632,
+      "clicks": 276,
       "date": "2026-12-18",
-      "keys": 2721
+      "keys": 3182
     }
   ],
-  "generated_at": "2026-12-18T11:35:39Z",
+  "generated_at": "2026-12-18T12:05:41Z",
   "last_30_days": {
-    "active_minutes": 9377,
-    "app_seconds": 632315,
+    "active_minutes": 9385,
+    "app_seconds": 633337,
     "apps": [
       {
         "name": "Chrome",
@@ -270,7 +270,7 @@
       },
       {
         "name": "VS Code",
-        "seconds": 212962
+        "seconds": 213984
       },
       {
         "name": "Obsidian",
@@ -305,12 +305,12 @@
         "seconds": 560
       }
     ],
-    "clicks": 72740,
-    "keys": 650470
+    "clicks": 72772,
+    "keys": 650931
   },
   "last_7_days": {
-    "active_minutes": 2025,
-    "app_seconds": 139540,
+    "active_minutes": 2033,
+    "app_seconds": 140562,
     "apps": [
       {
         "name": "Chrome",
@@ -318,7 +318,7 @@
       },
       {
         "name": "VS Code",
-        "seconds": 40406
+        "seconds": 41428
       },
       {
         "name": "Obsidian",
@@ -353,16 +353,16 @@
         "seconds": 57
       }
     ],
-    "clicks": 14084,
-    "keys": 118472
+    "clicks": 14116,
+    "keys": 118933
   },
   "today": {
-    "active_minutes": 51,
-    "app_seconds": 3610,
+    "active_minutes": 59,
+    "app_seconds": 4632,
     "apps": [
       {
         "name": "VS Code",
-        "seconds": 2146
+        "seconds": 3168
       },
       {
         "name": "Obsidian",
@@ -385,7 +385,7 @@
         "seconds": 2
       }
     ],
-    "clicks": 244,
+    "clicks": 276,
     "date": "2026-12-18",
     "hours": [
       {
@@ -444,9 +444,9 @@
         "keys": 0
       },
       {
-        "clicks": 79,
+        "clicks": 111,
         "hour": 11,
-        "keys": 1082
+        "keys": 1543
       },
       {
         "clicks": 0,
@@ -509,6 +509,6 @@
         "keys": 0
       }
     ],
-    "keys": 2721
+    "keys": 3182
   }
 }
