@@ -1,11 +1,11 @@
 {
   "all_time": {
-    "active_minutes": 9554,
-    "app_seconds": 655442,
+    "active_minutes": 9557,
+    "app_seconds": 655954,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 257622
+        "seconds": 258134
       },
       {
         "name": "VS Code",
@@ -44,7 +44,7 @@
         "seconds": 560
       }
     ],
-    "clicks": 72898,
+    "clicks": 72904,
     "keys": 663312
   },
   "daily": [
@@ -252,21 +252,21 @@
       "keys": 0
     },
     {
-      "active_minutes": 0,
-      "app_seconds": 4,
-      "clicks": 0,
+      "active_minutes": 3,
+      "app_seconds": 516,
+      "clicks": 6,
       "date": "2026-12-23",
       "keys": 0
     }
   ],
-  "generated_at": "2026-12-23T21:14:46Z",
+  "generated_at": "2026-12-23T21:44:48Z",
   "last_30_days": {
-    "active_minutes": 7826,
-    "app_seconds": 523964,
+    "active_minutes": 7829,
+    "app_seconds": 524476,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 207320
+        "seconds": 207832
       },
       {
         "name": "VS Code",
@@ -305,12 +305,12 @@
         "seconds": 560
       }
     ],
-    "clicks": 62012,
+    "clicks": 62018,
     "keys": 545616
   },
   "last_7_days": {
-    "active_minutes": 370,
-    "app_seconds": 25960,
+    "active_minutes": 373,
+    "app_seconds": 26472,
     "apps": [
       {
         "name": "VS Code",
@@ -322,7 +322,7 @@
       },
       {
         "name": "Chrome",
-        "seconds": 4094
+        "seconds": 4606
       },
       {
         "name": "Obsidian",
@@ -349,19 +349,19 @@
         "seconds": 2
       }
     ],
-    "clicks": 2638,
+    "clicks": 2644,
     "keys": 17787
   },
   "today": {
-    "active_minutes": 0,
-    "app_seconds": 4,
+    "active_minutes": 3,
+    "app_seconds": 516,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 4
+        "seconds": 516
       }
     ],
-    "clicks": 0,
+    "clicks": 6,
     "date": "2026-12-23",
     "hours": [
       {
@@ -470,7 +470,7 @@
         "keys": 0
       },
       {
-        "clicks": 0,
+        "clicks": 6,
         "hour": 21,
         "keys": 0
       },
