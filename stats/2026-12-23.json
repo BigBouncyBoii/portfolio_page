@@ -1,13 +1,13 @@
 {
-  "active_minutes": 0,
-  "app_seconds": 4,
+  "active_minutes": 3,
+  "app_seconds": 516,
   "apps": [
     {
       "name": "Chrome",
-      "seconds": 4
+      "seconds": 516
     }
   ],
-  "clicks": 0,
+  "clicks": 6,
   "date": "2026-12-23",
   "hours": [
     {
@@ -116,7 +116,7 @@
       "keys": 0
     },
     {
-      "clicks": 0,
+      "clicks": 6,
       "hour": 21,
       "keys": 0
     },
