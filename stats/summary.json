@@ -1,11 +1,11 @@
 {
   "all_time": {
-    "active_minutes": 9575,
-    "app_seconds": 656818,
+    "active_minutes": 9601,
+    "app_seconds": 658605,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 258314
+        "seconds": 258318
       },
       {
         "name": "VS Code",
@@ -21,15 +21,19 @@
       },
       {
         "name": "File Explorer",
-        "seconds": 8365
+        "seconds": 8462
       },
       {
         "name": "Other",
-        "seconds": 6912
+        "seconds": 7309
       },
       {
         "name": "Snipping Tool",
         "seconds": 1403
+      },
+      {
+        "name": "Counter-Strike 2",
+        "seconds": 997
       },
       {
         "name": "PowerPoint",
@@ -38,14 +42,10 @@
       {
         "name": "Edge",
         "seconds": 813
-      },
-      {
-        "name": "Excel",
-        "seconds": 560
       }
     ],
-    "clicks": 73081,
-    "keys": 663779
+    "clicks": 73242,
+    "keys": 663942
   },
   "daily": [
     {
@@ -252,21 +252,21 @@
       "keys": 0
     },
     {
-      "active_minutes": 16,
-      "app_seconds": 853,
-      "clicks": 172,
+      "active_minutes": 42,
+      "app_seconds": 2640,
+      "clicks": 333,
       "date": "2026-12-27",
-      "keys": 466
+      "keys": 629
     }
   ],
-  "generated_at": "2026-12-26T18:14:06Z",
+  "generated_at": "2026-12-26T18:44:09Z",
   "last_30_days": {
-    "active_minutes": 6531,
-    "app_seconds": 440402,
+    "active_minutes": 6557,
+    "app_seconds": 442189,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 176418
+        "seconds": 176422
       },
       {
         "name": "VS Code",
@@ -282,15 +282,19 @@
       },
       {
         "name": "Other",
-        "seconds": 4982
+        "seconds": 5379
       },
       {
         "name": "File Explorer",
-        "seconds": 4804
+        "seconds": 4901
       },
       {
         "name": "Snipping Tool",
         "seconds": 1049
+      },
+      {
+        "name": "Counter-Strike 2",
+        "seconds": 997
       },
       {
         "name": "PowerPoint",
@@ -299,69 +303,65 @@
       {
         "name": "Edge",
         "seconds": 639
-      },
-      {
-        "name": "Excel",
-        "seconds": 560
       }
     ],
-    "clicks": 50393,
-    "keys": 448121
+    "clicks": 50554,
+    "keys": 448284
   },
   "last_7_days": {
-    "active_minutes": 21,
-    "app_seconds": 1380,
+    "active_minutes": 47,
+    "app_seconds": 3167,
     "apps": [
       {
-        "name": "Chrome",
-        "seconds": 696
+        "name": "Counter-Strike 2",
+        "seconds": 997
       },
       {
         "name": "Other",
-        "seconds": 381
+        "seconds": 778
       },
       {
-        "name": "Counter-Strike 2",
-        "seconds": 162
+        "name": "Chrome",
+        "seconds": 700
       },
       {
         "name": "Task Manager",
-        "seconds": 80
+        "seconds": 534
       },
       {
         "name": "File Explorer",
-        "seconds": 61
+        "seconds": 158
       }
     ],
-    "clicks": 183,
-    "keys": 467
+    "clicks": 344,
+    "keys": 630
   },
   "today": {
-    "active_minutes": 16,
-    "app_seconds": 853,
+    "active_minutes": 42,
+    "app_seconds": 2640,
     "apps": [
       {
-        "name": "Other",
-        "seconds": 372
-      },
-      {
-        "name": "Chrome",
-        "seconds": 178
-      },
-      {
         "name": "Counter-Strike 2",
-        "seconds": 162
+        "seconds": 997
+      },
+      {
+        "name": "Other",
+        "seconds": 769
       },
       {
         "name": "Task Manager",
-        "seconds": 80
+        "seconds": 534
+      },
+      {
+        "name": "Chrome",
+        "seconds": 182
       },
       {
         "name": "File Explorer",
-        "seconds": 61
+        "seconds": 158
       }
     ],
-    "clicks": 172,
+    "clicks": 333,
     "date": "2026-12-27",
     "hours": [
       {
@@ -375,9 +375,9 @@
         "keys": 317
       },
       {
-        "clicks": 72,
+        "clicks": 233,
         "hour": 2,
-        "keys": 149
+        "keys": 312
       },
       {
         "clicks": 0,
@@ -485,6 +485,6 @@
         "keys": 0
       }
     ],
-    "keys": 466
+    "keys": 629
   }
 }
