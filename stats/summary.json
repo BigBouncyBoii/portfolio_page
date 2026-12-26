@@ -1,11 +1,11 @@
 {
   "all_time": {
-    "active_minutes": 9568,
-    "app_seconds": 656403,
+    "active_minutes": 9575,
+    "app_seconds": 656818,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 258231
+        "seconds": 258314
       },
       {
         "name": "VS Code",
@@ -21,11 +21,11 @@
       },
       {
         "name": "File Explorer",
-        "seconds": 8342
+        "seconds": 8365
       },
       {
         "name": "Other",
-        "seconds": 6729
+        "seconds": 6912
       },
       {
         "name": "Snipping Tool",
@@ -44,8 +44,8 @@
         "seconds": 560
       }
     ],
-    "clicks": 73009,
-    "keys": 663611
+    "clicks": 73081,
+    "keys": 663779
   },
   "daily": [
     {
@@ -252,21 +252,21 @@
       "keys": 0
     },
     {
-      "active_minutes": 9,
-      "app_seconds": 438,
-      "clicks": 100,
+      "active_minutes": 16,
+      "app_seconds": 853,
+      "clicks": 172,
       "date": "2026-12-27",
-      "keys": 298
+      "keys": 466
     }
   ],
-  "generated_at": "2026-12-26T17:59:50Z",
+  "generated_at": "2026-12-26T18:14:06Z",
   "last_30_days": {
-    "active_minutes": 6524,
-    "app_seconds": 439987,
+    "active_minutes": 6531,
+    "app_seconds": 440402,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 176335
+        "seconds": 176418
       },
       {
         "name": "VS Code",
@@ -282,11 +282,11 @@
       },
       {
         "name": "Other",
-        "seconds": 4799
+        "seconds": 4982
       },
       {
         "name": "File Explorer",
-        "seconds": 4781
+        "seconds": 4804
       },
       {
         "name": "Snipping Tool",
@@ -305,63 +305,63 @@
         "seconds": 560
       }
     ],
-    "clicks": 50321,
-    "keys": 447953
+    "clicks": 50393,
+    "keys": 448121
   },
   "last_7_days": {
-    "active_minutes": 14,
-    "app_seconds": 965,
+    "active_minutes": 21,
+    "app_seconds": 1380,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 613
+        "seconds": 696
       },
       {
         "name": "Other",
-        "seconds": 198
+        "seconds": 381
       },
       {
         "name": "Counter-Strike 2",
-        "seconds": 74
+        "seconds": 162
       },
       {
         "name": "Task Manager",
-        "seconds": 42
+        "seconds": 80
       },
       {
         "name": "File Explorer",
-        "seconds": 38
+        "seconds": 61
       }
     ],
-    "clicks": 111,
-    "keys": 299
+    "clicks": 183,
+    "keys": 467
   },
   "today": {
-    "active_minutes": 9,
-    "app_seconds": 438,
+    "active_minutes": 16,
+    "app_seconds": 853,
     "apps": [
       {
         "name": "Other",
-        "seconds": 189
+        "seconds": 372
       },
       {
         "name": "Chrome",
-        "seconds": 95
+        "seconds": 178
       },
       {
         "name": "Counter-Strike 2",
-        "seconds": 74
+        "seconds": 162
       },
       {
         "name": "Task Manager",
-        "seconds": 42
+        "seconds": 80
       },
       {
         "name": "File Explorer",
-        "seconds": 38
+        "seconds": 61
       }
     ],
-    "clicks": 100,
+    "clicks": 172,
     "date": "2026-12-27",
     "hours": [
       {
@@ -372,12 +372,12 @@
       {
         "clicks": 100,
         "hour": 1,
-        "keys": 298
+        "keys": 317
       },
       {
-        "clicks": 0,
+        "clicks": 72,
         "hour": 2,
-        "keys": 0
+        "keys": 149
       },
       {
         "clicks": 0,
@@ -485,6 +485,6 @@
         "keys": 0
       }
     ],
-    "keys": 298
+    "keys": 466
   }
 }
