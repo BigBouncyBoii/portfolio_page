@@ -1,11 +1,11 @@
 {
   "all_time": {
-    "active_minutes": 9557,
-    "app_seconds": 655954,
+    "active_minutes": 9560,
+    "app_seconds": 655969,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 258134
+        "seconds": 258137
       },
       {
         "name": "VS Code",
@@ -25,7 +25,7 @@
       },
       {
         "name": "Other",
-        "seconds": 6531
+        "seconds": 6543
       },
       {
         "name": "Snipping Tool",
@@ -44,184 +44,156 @@
         "seconds": 560
       }
     ],
-    "clicks": 72904,
-    "keys": 663312
+    "clicks": 72912,
+    "keys": 663316
   },
   "daily": [
     {
-      "active_minutes": 315,
-      "app_seconds": 20044,
-      "clicks": 2815,
-      "date": "2026-11-24",
-      "keys": 25588
+      "active_minutes": 126,
+      "app_seconds": 8953,
+      "clicks": 747,
+      "date": "2026-11-28",
+      "keys": 9100
     },
     {
-      "active_minutes": 344,
-      "app_seconds": 21627,
-      "clicks": 2188,
-      "date": "2026-11-25",
-      "keys": 32083
+      "active_minutes": 309,
+      "app_seconds": 19328,
+      "clicks": 2682,
+      "date": "2026-11-29",
+      "keys": 27953
+    },
+    {
+      "active_minutes": 352,
+      "app_seconds": 23918,
+      "clicks": 3316,
+      "date": "2026-11-30",
+      "keys": 21710
+    },
+    {
+      "active_minutes": 429,
+      "app_seconds": 28538,
+      "clicks": 3236,
+      "date": "2026-12-01",
+      "keys": 32719
+    },
+    {
+      "active_minutes": 191,
+      "app_seconds": 12870,
+      "clicks": 1710,
+      "date": "2026-12-02",
+      "keys": 15071
+    },
+    {
+      "active_minutes": 146,
+      "app_seconds": 9485,
+      "clicks": 1008,
+      "date": "2026-12-03",
+      "keys": 9123
+    },
+    {
+      "active_minutes": 248,
+      "app_seconds": 16338,
+      "clicks": 2157,
+      "date": "2026-12-04",
+      "keys": 16654
+    },
+    {
+      "active_minutes": 112,
+      "app_seconds": 6787,
+      "clicks": 981,
+      "date": "2026-12-05",
+      "keys": 10219
+    },
+    {
+      "active_minutes": 332,
+      "app_seconds": 21734,
+      "clicks": 3531,
+      "date": "2026-12-06",
+      "keys": 26047
+    },
+    {
+      "active_minutes": 457,
+      "app_seconds": 30316,
+      "clicks": 3803,
+      "date": "2026-12-07",
+      "keys": 34924
+    },
+    {
+      "active_minutes": 452,
+      "app_seconds": 29768,
+      "clicks": 3190,
+      "date": "2026-12-08",
+      "keys": 33394
+    },
+    {
+      "active_minutes": 365,
+      "app_seconds": 23456,
+      "clicks": 3111,
+      "date": "2026-12-09",
+      "keys": 25278
+    },
+    {
+      "active_minutes": 506,
+      "app_seconds": 33869,
+      "clicks": 3332,
+      "date": "2026-12-10",
+      "keys": 40032
+    },
+    {
+      "active_minutes": 372,
+      "app_seconds": 26537,
+      "clicks": 3009,
+      "date": "2026-12-11",
+      "keys": 23024
+    },
+    {
+      "active_minutes": 190,
+      "app_seconds": 13448,
+      "clicks": 1310,
+      "date": "2026-12-12",
+      "keys": 9697
     },
     {
       "active_minutes": 350,
-      "app_seconds": 23475,
-      "clicks": 3148,
-      "date": "2026-11-26",
-      "keys": 23807
-    },
-    {
-      "active_minutes": 391,
-      "app_seconds": 25343,
-      "clicks": 4212,
-      "date": "2026-11-27",
-      "keys": 22493
-    },
-    {
-      "active_minutes": 224,
-      "app_seconds": 14907,
-      "clicks": 1827,
-      "date": "2026-11-28",
-      "keys": 17734
-    },
-    {
-      "active_minutes": 278,
-      "app_seconds": 18368,
-      "clicks": 2462,
-      "date": "2026-11-29",
-      "keys": 21867
-    },
-    {
-      "active_minutes": 371,
-      "app_seconds": 25027,
-      "clicks": 3276,
-      "date": "2026-11-30",
-      "keys": 22478
-    },
-    {
-      "active_minutes": 369,
-      "app_seconds": 24137,
-      "clicks": 2888,
-      "date": "2026-12-01",
-      "keys": 32077
-    },
-    {
-      "active_minutes": 81,
-      "app_seconds": 5617,
-      "clicks": 677,
-      "date": "2026-12-02",
-      "keys": 6388
-    },
-    {
-      "active_minutes": 209,
-      "app_seconds": 14226,
-      "clicks": 1224,
-      "date": "2026-12-03",
-      "keys": 14061
-    },
-    {
-      "active_minutes": 185,
-      "app_seconds": 11597,
-      "clicks": 1941,
-      "date": "2026-12-04",
-      "keys": 11716
-    },
-    {
-      "active_minutes": 256,
-      "app_seconds": 16724,
-      "clicks": 2510,
-      "date": "2026-12-05",
-      "keys": 23238
-    },
-    {
-      "active_minutes": 357,
-      "app_seconds": 23627,
-      "clicks": 3383,
-      "date": "2026-12-06",
-      "keys": 26897
-    },
-    {
-      "active_minutes": 431,
-      "app_seconds": 28474,
-      "clicks": 3427,
-      "date": "2026-12-07",
-      "keys": 28094
-    },
-    {
-      "active_minutes": 424,
-      "app_seconds": 27475,
-      "clicks": 3016,
-      "date": "2026-12-08",
-      "keys": 33828
-    },
-    {
-      "active_minutes": 482,
-      "app_seconds": 31800,
-      "clicks": 4273,
-      "date": "2026-12-09",
-      "keys": 32974
-    },
-    {
-      "active_minutes": 419,
-      "app_seconds": 28642,
-      "clicks": 2304,
-      "date": "2026-12-10",
-      "keys": 32503
-    },
-    {
-      "active_minutes": 275,
-      "app_seconds": 19504,
-      "clicks": 2199,
-      "date": "2026-12-11",
-      "keys": 18488
-    },
-    {
-      "active_minutes": 279,
-      "app_seconds": 19351,
-      "clicks": 2267,
-      "date": "2026-12-12",
-      "keys": 14760
-    },
-    {
-      "active_minutes": 451,
-      "app_seconds": 31170,
-      "clicks": 3103,
+      "app_seconds": 24284,
+      "clicks": 2619,
       "date": "2026-12-13",
-      "keys": 28591
+      "keys": 24851
     },
     {
-      "active_minutes": 275,
-      "app_seconds": 18721,
-      "clicks": 1866,
+      "active_minutes": 440,
+      "app_seconds": 29707,
+      "clicks": 3047,
       "date": "2026-12-14",
-      "keys": 15096
+      "keys": 24624
     },
     {
-      "active_minutes": 414,
-      "app_seconds": 29009,
-      "clicks": 2581,
+      "active_minutes": 326,
+      "app_seconds": 23566,
+      "clicks": 2096,
       "date": "2026-12-15",
-      "keys": 30028
+      "keys": 19973
     },
     {
-      "active_minutes": 276,
-      "app_seconds": 19139,
-      "clicks": 1787,
+      "active_minutes": 412,
+      "app_seconds": 28226,
+      "clicks": 2595,
       "date": "2026-12-16",
-      "keys": 13040
+      "keys": 24779
     },
     {
-      "active_minutes": 279,
-      "app_seconds": 18540,
-      "clicks": 2236,
+      "active_minutes": 240,
+      "app_seconds": 15577,
+      "clicks": 2044,
       "date": "2026-12-17",
-      "keys": 14236
+      "keys": 11806
     },
     {
-      "active_minutes": 91,
-      "app_seconds": 7416,
-      "clicks": 402,
+      "active_minutes": 155,
+      "app_seconds": 12317,
+      "clicks": 686,
       "date": "2026-12-18",
-      "keys": 3551
+      "keys": 6676
     },
     {
       "active_minutes": 0,
@@ -252,45 +224,73 @@
       "keys": 0
     },
     {
-      "active_minutes": 3,
-      "app_seconds": 516,
-      "clicks": 6,
+      "active_minutes": 0,
+      "app_seconds": 0,
+      "clicks": 0,
       "date": "2026-12-23",
       "keys": 0
+    },
+    {
+      "active_minutes": 5,
+      "app_seconds": 527,
+      "clicks": 11,
+      "date": "2026-12-24",
+      "keys": 1
+    },
+    {
+      "active_minutes": 0,
+      "app_seconds": 0,
+      "clicks": 0,
+      "date": "2026-12-25",
+      "keys": 0
+    },
+    {
+      "active_minutes": 0,
+      "app_seconds": 0,
+      "clicks": 0,
+      "date": "2026-12-26",
+      "keys": 0
+    },
+    {
+      "active_minutes": 1,
+      "app_seconds": 4,
+      "clicks": 3,
+      "date": "2026-12-27",
+      "keys": 3
     }
   ],
-  "generated_at": "2026-12-23T21:44:48Z",
+  "generated_at": "2026-12-26T17:45:24Z",
   "last_30_days": {
-    "active_minutes": 7829,
-    "app_seconds": 524476,
+    "active_minutes": 6516,
+    "app_seconds": 439553,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 207832
+        "seconds": 176241
       },
       {
         "name": "VS Code",
-        "seconds": 154867
+        "seconds": 122078
       },
       {
         "name": "Obsidian",
-        "seconds": 129446
+        "seconds": 114032
       },
       {
         "name": "Word",
-        "seconds": 16914
+        "seconds": 14288
       },
       {
         "name": "File Explorer",
-        "seconds": 6234
+        "seconds": 4743
       },
       {
         "name": "Other",
-        "seconds": 5240
+        "seconds": 4613
       },
       {
         "name": "Snipping Tool",
-        "seconds": 1251
+        "seconds": 1049
       },
       {
         "name": "PowerPoint",
@@ -298,71 +298,47 @@
       },
       {
         "name": "Edge",
-        "seconds": 708
+        "seconds": 639
       },
       {
         "name": "Excel",
         "seconds": 560
       }
     ],
-    "clicks": 62018,
-    "keys": 545616
+    "clicks": 50224,
+    "keys": 447658
   },
   "last_7_days": {
-    "active_minutes": 373,
-    "app_seconds": 26472,
+    "active_minutes": 6,
+    "app_seconds": 531,
     "apps": [
       {
-        "name": "VS Code",
-        "seconds": 14614
-      },
-      {
-        "name": "Word",
-        "seconds": 5372
-      },
-      {
         "name": "Chrome",
-        "seconds": 4606
-      },
-      {
-        "name": "Obsidian",
-        "seconds": 1224
-      },
-      {
-        "name": "File Explorer",
-        "seconds": 358
+        "seconds": 519
       },
       {
         "name": "Other",
-        "seconds": 237
-      },
-      {
-        "name": "Notepad",
-        "seconds": 57
-      },
-      {
-        "name": "Edge",
-        "seconds": 2
-      },
-      {
-        "name": "Snipping Tool",
-        "seconds": 2
+        "seconds": 12
       }
     ],
-    "clicks": 2644,
-    "keys": 17787
+    "clicks": 14,
+    "keys": 4
   },
   "today": {
-    "active_minutes": 3,
-    "app_seconds": 516,
+    "active_minutes": 1,
+    "app_seconds": 4,
     "apps": [
       {
+        "name": "Other",
+        "seconds": 3
+      },
+      {
         "name": "Chrome",
-        "seconds": 516
+        "seconds": 1
       }
     ],
-    "clicks": 6,
-    "date": "2026-12-23",
+    "clicks": 3,
+    "date": "2026-12-27",
     "hours": [
       {
         "clicks": 0,
@@ -370,9 +346,9 @@
         "keys": 0
       },
       {
-        "clicks": 0,
+        "clicks": 3,
         "hour": 1,
-        "keys": 0
+        "keys": 3
       },
       {
         "clicks": 0,
@@ -470,7 +446,7 @@
         "keys": 0
       },
       {
-        "clicks": 6,
+        "clicks": 0,
         "hour": 21,
         "keys": 0
       },
@@ -485,6 +461,6 @@
         "keys": 0
       }
     ],
-    "keys": 0
+    "keys": 3
   }
 }
