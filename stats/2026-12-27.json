@@ -1,17 +1,29 @@
 {
-  "active_minutes": 1,
-  "app_seconds": 4,
+  "active_minutes": 9,
+  "app_seconds": 438,
   "apps": [
     {
       "name": "Other",
-      "seconds": 3
+      "seconds": 189
     },
     {
       "name": "Chrome",
-      "seconds": 1
+      "seconds": 95
+    },
+    {
+      "name": "Counter-Strike 2",
+      "seconds": 74
+    },
+    {
+      "name": "Task Manager",
+      "seconds": 42
+    },
+    {
+      "name": "File Explorer",
+      "seconds": 38
     }
   ],
-  "clicks": 3,
+  "clicks": 100,
   "date": "2026-12-27",
   "hours": [
     {
@@ -20,9 +32,9 @@
       "keys": 0
     },
     {
-      "clicks": 3,
+      "clicks": 100,
       "hour": 1,
-      "keys": 3
+      "keys": 298
     },
     {
       "clicks": 0,
@@ -135,5 +147,5 @@
       "keys": 0
     }
   ],
-  "keys": 3
+  "keys": 298
 }
