@@ -1,15 +1,15 @@
 {
   "all_time": {
-    "active_minutes": 9705,
-    "app_seconds": 665319,
+    "active_minutes": 9712,
+    "app_seconds": 665821,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 260954
+        "seconds": 261248
       },
       {
         "name": "VS Code",
-        "seconds": 232610
+        "seconds": 232747
       },
       {
         "name": "Obsidian",
@@ -21,11 +21,11 @@
       },
       {
         "name": "File Explorer",
-        "seconds": 8816
+        "seconds": 8885
       },
       {
         "name": "Other",
-        "seconds": 7515
+        "seconds": 7517
       },
       {
         "name": "Snipping Tool",
@@ -44,8 +44,8 @@
         "seconds": 839
       }
     ],
-    "clicks": 74177,
-    "keys": 674823
+    "clicks": 74290,
+    "keys": 675231
   },
   "daily": [
     {
@@ -252,25 +252,25 @@
       "keys": 1181
     },
     {
-      "active_minutes": 46,
-      "app_seconds": 2945,
-      "clicks": 364,
+      "active_minutes": 53,
+      "app_seconds": 3447,
+      "clicks": 477,
       "date": "2026-12-30",
-      "keys": 4148
+      "keys": 4556
     }
   ],
-  "generated_at": "2026-12-30T09:51:35Z",
+  "generated_at": "2026-12-30T10:21:36Z",
   "last_30_days": {
-    "active_minutes": 5874,
-    "app_seconds": 396704,
+    "active_minutes": 5881,
+    "app_seconds": 397206,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 153153
+        "seconds": 153447
       },
       {
         "name": "VS Code",
-        "seconds": 110333
+        "seconds": 110470
       },
       {
         "name": "Obsidian",
@@ -282,11 +282,11 @@
       },
       {
         "name": "Other",
-        "seconds": 5389
+        "seconds": 5391
       },
       {
         "name": "File Explorer",
-        "seconds": 4991
+        "seconds": 5060
       },
       {
         "name": "Counter-Strike 2",
@@ -305,20 +305,20 @@
         "seconds": 656
       }
     ],
-    "clicks": 44744,
-    "keys": 400402
+    "clicks": 44857,
+    "keys": 400810
   },
   "last_7_days": {
-    "active_minutes": 151,
-    "app_seconds": 9881,
+    "active_minutes": 158,
+    "app_seconds": 10383,
     "apps": [
       {
-        "name": "VS Code",
-        "seconds": 3436
+        "name": "Chrome",
+        "seconds": 3630
       },
       {
-        "name": "Chrome",
-        "seconds": 3336
+        "name": "VS Code",
+        "seconds": 3573
       },
       {
         "name": "Counter-Strike 2",
@@ -326,39 +326,39 @@
       },
       {
         "name": "Other",
-        "seconds": 984
+        "seconds": 986
+      },
+      {
+        "name": "File Explorer",
+        "seconds": 581
       },
       {
         "name": "Task Manager",
         "seconds": 538
       },
       {
-        "name": "File Explorer",
-        "seconds": 512
-      },
-      {
         "name": "Edge",
         "seconds": 41
       }
     ],
-    "clicks": 1279,
-    "keys": 11511
+    "clicks": 1392,
+    "keys": 11919
   },
   "today": {
-    "active_minutes": 46,
-    "app_seconds": 2945,
+    "active_minutes": 53,
+    "app_seconds": 3447,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 1880
+        "seconds": 2174
       },
       {
         "name": "VS Code",
-        "seconds": 922
+        "seconds": 1059
       },
       {
         "name": "File Explorer",
-        "seconds": 99
+        "seconds": 168
       },
       {
         "name": "Edge",
@@ -366,10 +366,10 @@
       },
       {
         "name": "Other",
-        "seconds": 4
+        "seconds": 6
       }
     ],
-    "clicks": 364,
+    "clicks": 477,
     "date": "2026-12-30",
     "hours": [
       {
@@ -458,9 +458,9 @@
         "keys": 1620
       },
       {
-        "clicks": 301,
+        "clicks": 414,
         "hour": 17,
-        "keys": 2528
+        "keys": 2936
       },
       {
         "clicks": 0,
@@ -493,6 +493,6 @@
         "keys": 0
       }
     ],
-    "keys": 4148
+    "keys": 4556
   }
 }
