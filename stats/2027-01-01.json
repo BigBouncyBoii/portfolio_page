@@ -1,29 +1,29 @@
 {
-  "active_minutes": 30,
-  "app_seconds": 1884,
+  "active_minutes": 41,
+  "app_seconds": 2864,
   "apps": [
     {
       "name": "VS Code",
-      "seconds": 1293
+      "seconds": 1811
     },
     {
       "name": "Chrome",
-      "seconds": 369
+      "seconds": 605
     },
     {
       "name": "Other",
-      "seconds": 137
+      "seconds": 327
+    },
+    {
+      "name": "File Explorer",
+      "seconds": 71
     },
     {
       "name": "Task Manager",
       "seconds": 50
-    },
-    {
-      "name": "File Explorer",
-      "seconds": 35
     }
   ],
-  "clicks": 220,
+  "clicks": 317,
   "date": "2027-01-01",
   "hours": [
     {
@@ -102,9 +102,9 @@
       "keys": 2583
     },
     {
-      "clicks": 35,
+      "clicks": 132,
       "hour": 15,
-      "keys": 50
+      "keys": 937
     },
     {
       "clicks": 0,
@@ -147,5 +147,5 @@
       "keys": 0
     }
   ],
-  "keys": 2633
+  "keys": 3520
 }
