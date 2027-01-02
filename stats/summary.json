@@ -1,7 +1,7 @@
 {
   "all_time": {
-    "active_minutes": 9755,
-    "app_seconds": 668814,
+    "active_minutes": 9756,
+    "app_seconds": 668828,
     "apps": [
       {
         "name": "Chrome",
@@ -9,7 +9,7 @@
       },
       {
         "name": "VS Code",
-        "seconds": 234687
+        "seconds": 234696
       },
       {
         "name": "Obsidian",
@@ -25,7 +25,7 @@
       },
       {
         "name": "Other",
-        "seconds": 7844
+        "seconds": 7849
       },
       {
         "name": "Snipping Tool",
@@ -44,7 +44,7 @@
         "seconds": 839
       }
     ],
-    "clicks": 74607,
+    "clicks": 74610,
     "keys": 678755
   },
   "daily": [
@@ -252,17 +252,17 @@
       "keys": 3524
     },
     {
-      "active_minutes": 0,
-      "app_seconds": 0,
-      "clicks": 0,
+      "active_minutes": 1,
+      "app_seconds": 14,
+      "clicks": 3,
       "date": "2027-01-02",
       "keys": 0
     }
   ],
-  "generated_at": "2027-01-01T16:11:35Z",
+  "generated_at": "2027-01-02T02:30:42Z",
   "last_30_days": {
-    "active_minutes": 5158,
-    "app_seconds": 349306,
+    "active_minutes": 5159,
+    "app_seconds": 349320,
     "apps": [
       {
         "name": "Chrome",
@@ -274,7 +274,7 @@
       },
       {
         "name": "VS Code",
-        "seconds": 95958
+        "seconds": 95967
       },
       {
         "name": "Word",
@@ -282,7 +282,7 @@
       },
       {
         "name": "Other",
-        "seconds": 4884
+        "seconds": 4889
       },
       {
         "name": "File Explorer",
@@ -305,16 +305,16 @@
         "seconds": 651
       }
     ],
-    "clicks": 39220,
+    "clicks": 39223,
     "keys": 347421
   },
   "last_7_days": {
-    "active_minutes": 196,
-    "app_seconds": 12849,
+    "active_minutes": 197,
+    "app_seconds": 12863,
     "apps": [
       {
         "name": "VS Code",
-        "seconds": 5513
+        "seconds": 5522
       },
       {
         "name": "Chrome",
@@ -322,7 +322,7 @@
       },
       {
         "name": "Other",
-        "seconds": 1304
+        "seconds": 1309
       },
       {
         "name": "Counter-Strike 2",
@@ -341,14 +341,23 @@
         "seconds": 41
       }
     ],
-    "clicks": 1698,
+    "clicks": 1701,
     "keys": 15442
   },
   "today": {
-    "active_minutes": 0,
-    "app_seconds": 0,
-    "apps": [],
-    "clicks": 0,
+    "active_minutes": 1,
+    "app_seconds": 14,
+    "apps": [
+      {
+        "name": "VS Code",
+        "seconds": 9
+      },
+      {
+        "name": "Other",
+        "seconds": 5
+      }
+    ],
+    "clicks": 3,
     "date": "2027-01-02",
     "hours": [
       {
@@ -357,7 +366,7 @@
         "keys": 0
       },
       {
-        "clicks": 0,
+        "clicks": 3,
         "hour": 1,
         "keys": 0
       },
