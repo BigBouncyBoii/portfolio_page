@@ -1,8 +1,17 @@
 {
-  "active_minutes": 0,
-  "app_seconds": 0,
-  "apps": [],
-  "clicks": 0,
+  "active_minutes": 1,
+  "app_seconds": 14,
+  "apps": [
+    {
+      "name": "VS Code",
+      "seconds": 9
+    },
+    {
+      "name": "Other",
+      "seconds": 5
+    }
+  ],
+  "clicks": 3,
   "date": "2027-01-02",
   "hours": [
     {
@@ -11,7 +20,7 @@
       "keys": 0
     },
     {
-      "clicks": 0,
+      "clicks": 3,
       "hour": 1,
       "keys": 0
     },
