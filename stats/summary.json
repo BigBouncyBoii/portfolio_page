@@ -1,15 +1,15 @@
 {
   "all_time": {
-    "active_minutes": 9860,
-    "app_seconds": 675643,
+    "active_minutes": 9880,
+    "app_seconds": 677055,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 264547
+        "seconds": 265619
       },
       {
         "name": "VS Code",
-        "seconds": 238680
+        "seconds": 238768
       },
       {
         "name": "Obsidian",
@@ -21,7 +21,7 @@
       },
       {
         "name": "File Explorer",
-        "seconds": 9093
+        "seconds": 9343
       },
       {
         "name": "Other",
@@ -29,7 +29,7 @@
       },
       {
         "name": "Snipping Tool",
-        "seconds": 1403
+        "seconds": 1405
       },
       {
         "name": "Counter-Strike 2",
@@ -44,8 +44,8 @@
         "seconds": 839
       }
     ],
-    "clicks": 75619,
-    "keys": 686946
+    "clicks": 75913,
+    "keys": 689351
   },
   "daily": [
     {
@@ -252,25 +252,25 @@
       "keys": 3524
     },
     {
-      "active_minutes": 105,
-      "app_seconds": 6829,
-      "clicks": 1012,
+      "active_minutes": 125,
+      "app_seconds": 8241,
+      "clicks": 1306,
       "date": "2027-01-02",
-      "keys": 8191
+      "keys": 10596
     }
   ],
-  "generated_at": "2027-01-02T05:00:49Z",
+  "generated_at": "2027-01-02T05:30:50Z",
   "last_30_days": {
-    "active_minutes": 5263,
-    "app_seconds": 356135,
+    "active_minutes": 5283,
+    "app_seconds": 357547,
     "apps": [
       {
         "name": "Chrome",
-        "seconds": 133500
+        "seconds": 134572
       },
       {
         "name": "VS Code",
-        "seconds": 99951
+        "seconds": 100039
       },
       {
         "name": "Obsidian",
@@ -286,7 +286,7 @@
       },
       {
         "name": "File Explorer",
-        "seconds": 4189
+        "seconds": 4439
       },
       {
         "name": "Counter-Strike 2",
@@ -298,39 +298,39 @@
       },
       {
         "name": "Snipping Tool",
-        "seconds": 779
+        "seconds": 781
       },
       {
         "name": "Edge",
         "seconds": 651
       }
     ],
-    "clicks": 40232,
-    "keys": 355612
+    "clicks": 40526,
+    "keys": 358017
   },
   "last_7_days": {
-    "active_minutes": 301,
-    "app_seconds": 19678,
+    "active_minutes": 321,
+    "app_seconds": 21090,
     "apps": [
       {
         "name": "VS Code",
-        "seconds": 9506
+        "seconds": 9594
       },
       {
         "name": "Chrome",
-        "seconds": 6411
+        "seconds": 7483
       },
       {
         "name": "Other",
         "seconds": 1309
       },
       {
-        "name": "Counter-Strike 2",
-        "seconds": 1034
+        "name": "File Explorer",
+        "seconds": 1039
       },
       {
-        "name": "File Explorer",
-        "seconds": 789
+        "name": "Counter-Strike 2",
+        "seconds": 1034
       },
       {
         "name": "Task Manager",
@@ -339,33 +339,41 @@
       {
         "name": "Edge",
         "seconds": 41
+      },
+      {
+        "name": "Snipping Tool",
+        "seconds": 2
       }
     ],
-    "clicks": 2710,
-    "keys": 23633
+    "clicks": 3004,
+    "keys": 26038
   },
   "today": {
-    "active_minutes": 105,
-    "app_seconds": 6829,
+    "active_minutes": 125,
+    "app_seconds": 8241,
     "apps": [
       {
         "name": "VS Code",
-        "seconds": 3993
+        "seconds": 4081
       },
       {
         "name": "Chrome",
-        "seconds": 2694
+        "seconds": 3766
       },
       {
         "name": "File Explorer",
-        "seconds": 137
+        "seconds": 387
       },
       {
         "name": "Other",
         "seconds": 5
+      },
+      {
+        "name": "Snipping Tool",
+        "seconds": 2
       }
     ],
-    "clicks": 1012,
+    "clicks": 1306,
     "date": "2027-01-02",
     "hours": [
       {
@@ -434,9 +442,9 @@
         "keys": 3417
       },
       {
-        "clicks": 0,
+        "clicks": 294,
         "hour": 13,
-        "keys": 0
+        "keys": 2405
       },
       {
         "clicks": 0,
@@ -489,6 +497,6 @@
         "keys": 0
       }
     ],
-    "keys": 8191
+    "keys": 10596
   }
 }
